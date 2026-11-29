@@ -1842,6 +1842,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[orwa-mahmoud/nightshift](https://github.com/orwa-mahmoud/nightshift)** - Punch list, clock-out gate and receipts for long agent runs
 - **[momentic-ai/skills](https://github.com/momentic-ai/skills)** - Write, run, and repair Momentic browser and mobile E2E tests
 - **[awss1i/checking-a-page](https://github.com/awss1i/assay/tree/main/plugins/assay/skills/checking-a-page)** - Check a web page by driving every control in Chromium
+- **[DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill)** - Agentic engineering with formal verification and independent model review.
 - **[hlibsuslov/telegram-bot-ui](https://github.com/hlibsuslov/telegram-bot-ui)** - Design Telegram bot keyboards, widgets and Mini Apps
 - **[anysearch-ai/anysearch](https://github.com/anysearch-ai/anysearch-skill/blob/main/SKILL.md)** - Search web and domain sources with parallel queries
 - **[gfargo/tui-design-skill](https://github.com/gfargo/tui-design-skill)** - Design and review clean, professional terminal UIs and CLIs
@@ -1899,6 +1900,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[JayPokale/chisle](https://github.com/JayPokale/Chisle/tree/main/skills/chisle)** - Cuts agent tokens: terse prose, lean code, trimmed tool output
 - **[tinqiao-oss/engramory](https://github.com/tinqiao-oss/engramory)** - Curated plain-Markdown long-term memory with a size-capped index
 - **[wrg32786/aigent-os](https://github.com/wrg32786/aigent-os)** - Claude Code auto-clear harness with capsule memory
+- **[qingsongcui/contextcore](https://github.com/qingsongcui/ContextCore)** - Cross-agent session relay and source-cited memory across coding assistants
 - **[hussi9/skill-router](https://github.com/hussi9/skill-router)** - Routes each Claude Code prompt to the right installed skill
 - **[Protocol-zero-0/compound-memory](https://github.com/Protocol-zero-0/compound-memory/tree/main/skills/compound-memory)** - Cross-session, cross-machine long-term memory for Claude Code and Codex
 
