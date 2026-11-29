@@ -1600,6 +1600,11 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[adkit/ads-skills](https://github.com/adkit/ads-skills)** - Create, edit and report on campaigns across eight ad platforms
 - **[everyinfra/seo-skills](https://github.com/everyinfra/seo-skills)** - Open-source SEO and GEO audits, keyword and SERP research
 - **[akii-technologies-ltd/schema-markup](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/tree/main/skills/schema-markup)** - Write and check JSON-LD markup for a web page
+- **[hermoso-ai/hermoso](https://github.com/hermoso-ai/hermoso/tree/main/skills)** - Ad research, image and video ads, posting, campaign management
+- **[zhuyansen/backlink-guard](https://github.com/zhuyansen/backlink-guard)** - Vet link sources against Google spam policies before submitting
+- **[backtrue/thinkwithblack-skill](https://github.com/backtrue/thinkwithblack-skill)** - 365 bilingual marketing workflows for ads, pricing, and customer retention.
+- **[ColinGPT9/clips-kitty](https://github.com/ColinGPT9/clips-studio/tree/main/skills/clips-kitty)** - Turn long videos into captioned vertical clips locally
+- **[gomarble-ai/marketing-agent](https://github.com/gomarble-ai/marketing-agent)** - Analyze and manage Meta and Google Ads via GoMarble MCP
 
 </details>
 
@@ -1679,6 +1684,10 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[tw93/mole](https://github.com/tw93/Mole/tree/main/skills/mole)** - Drive the Mole CLI to clean macOS and Windows
 - **[busabase/busabase](https://github.com/busabase/busabase)** - Approval-first database workspace for AI agents
 - **[Frihet-io/frihet-mcp](https://github.com/Frihet-io/frihet-mcp/tree/main/skills/frihet-mcp)** - AI-native ERP skills for invoicing, CRM, expenses, and tax compliance
+- **[kinlace/parent-recap](https://github.com/kinlace/parent-recap)** - Evening email brief of Finnish school, daycare and club messages
+- **[selfishprimate/seekter](https://github.com/selfishprimate/seekter)** - Daily job search, rule-based filtering and form filling in Chrome
+- **[kcy4334-lgtm/translate-book-arxiv](https://github.com/kcy4334-lgtm/translate-book-arxiv)** - Translate arXiv papers into print-ready editions from their LaTeX source
+- **[helloo1568/slidemuse](https://github.com/helloo1568/slidemuse)** - Turn PDFs and papers into styled slides
 
 </details>
 
@@ -1833,6 +1842,18 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[momentic-ai/skills](https://github.com/momentic-ai/skills)** - Write, run, and repair Momentic browser and mobile E2E tests
 - **[awss1i/checking-a-page](https://github.com/awss1i/assay/tree/main/plugins/assay/skills/checking-a-page)** - Check a web page by driving every control in Chromium
 - **[gfargo/tui-design-skill](https://github.com/gfargo/tui-design-skill)** - Design and review clean, professional terminal UIs and CLIs
+- **[SandeepAi369/agent-first-browse](https://github.com/SandeepAi369/Agent-first-browse/tree/main/.claude/skills/agent-first-browse)** - Token-efficient Playwright browser automation skill and zero-API MCP server
+- **[BingoWon/apple-dev-docs](https://github.com/BingoWon/apple-rag-mcp/tree/main/skills/apple-dev-docs)** - Search Apple developer docs and WWDC transcripts via MCP/CLI
+- **[Innei/ryugi](https://github.com/Innei/ryugi)** - Interactive artboards, design docs and reviews for coding agents
+- **[e2e-inc/e2e](https://github.com/e2e-inc/e2e/tree/main/skills/e2e)** - Write, run and debug end-to-end tests for web and mobile
+- **[abdiraimov-otabek/dashboard-design-skill](https://github.com/abdiraimov-otabek/dashboard-design-skill)** - Clean, honest dashboard UI for web and SwiftUI
+- **[CHSZLab/aae](https://github.com/CHSZLab/AgenticAlgorithmEngineering)** - Hypothesis-driven performance optimization with verified patches and PDF reports
+- **[HKTITAN/skills](https://github.com/HKTITAN/skills)** - UI craft, design tokens, SVG, sound and launch film skills
+- **[OyadotAI/oya-browser](https://github.com/OyadotAI/oya-browser/tree/main/skills/oya-browser)** - Real Chrome browser automation and Playwright playbooks for coding agents
+- **[anasfik/FlutterGuard](https://github.com/anasfik/FlutterGuard/tree/main/skill)** - Static security audit of released Flutter APKs on Android
+- **[off-grid-ai/skills](https://github.com/off-grid-ai/skills)** - 49 skills for testing, design review, refactoring and deploys
+- **[hyper-elements/hyper-elements](https://github.com/hyper-elements/hyper-elements/tree/main/skills/hyper-elements)** - Write emails, pages, PDFs and images as React components
+- **[hyper-elements/email-testing](https://github.com/hyper-elements/hyper-elements/tree/main/skills/email-testing)** - Preview and check any HTML email in Outlook and Gmail
 
 </details>
 
@@ -1875,6 +1896,8 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[JayPokale/chisle](https://github.com/JayPokale/Chisle/tree/main/skills/chisle)** - Cuts agent tokens: terse prose, lean code, trimmed tool output
 - **[tinqiao-oss/engramory](https://github.com/tinqiao-oss/engramory)** - Curated plain-Markdown long-term memory with a size-capped index
 - **[wrg32786/aigent-os](https://github.com/wrg32786/aigent-os)** - Claude Code auto-clear harness with capsule memory
+- **[hussi9/skill-router](https://github.com/hussi9/skill-router)** - Routes each Claude Code prompt to the right installed skill
+- **[Protocol-zero-0/compound-memory](https://github.com/Protocol-zero-0/compound-memory/tree/main/skills/compound-memory)** - Cross-session, cross-machine long-term memory for Claude Code and Codex
 
 </details>
 
@@ -1954,6 +1977,10 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[mhfed/vn-law-check](https://github.com/mhfed/vn-law-check)** - Audit websites and apps against Vietnamese law
 - **[Vladimir-Human/ru-marketplace-mcp](https://github.com/Vladimir-Human/ru-marketplace-mcp)** - 15 skills for read-only search, product cards, seller details, reviews, and cross-marketplace price comparison across 12 Russian and Chinese marketplaces without API keys
 - **[everyinfra/everyinfra-agent-plugins](https://github.com/everyinfra/everyinfra-agent-plugins)** - Public data from 100+ platforms, web search, CAPTCHA solving
+- **[CSS-Electronics/cansub-reverse-engineering](https://github.com/CSS-Electronics/can-bus-reverse-engineering-skills/tree/master/.claude/skills/cansub-reverse-engineering)** - Reverse engineer CAN bus signals into DBC files
+- **[obendidi/trackflow](https://github.com/obendidi/trackflow/tree/main/skills/trackflow)** - Local Apache-2.0 ONNX video object tracking, search, and Parquet export
+- **[mims-harvard/ToolUniverse](https://github.com/mims-harvard/ToolUniverse/tree/main/skills)** - Biomedical research skills for drug discovery, oncology and rare disease
+- **[alexgaoth/find-reverse-engineered](https://github.com/alexgaoth/awesome-reverse-engineered/tree/main/plugin/skills/find-reverse-engineered)** - Find open-source reverse-engineered tools for closed apps and devices
 
 </details>
 
