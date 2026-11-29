@@ -1979,7 +1979,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[goul4rt/lgpd-skills](https://github.com/goul4rt/lgpd-skills)** - LGPD privacy audits, consent ledgers and DSAR endpoints
 - **[Vladimir-Human/ru-marketplace-mcp](https://github.com/Vladimir-Human/ru-marketplace-mcp)** - 15 skills for read-only search, product cards, seller details, reviews, and cross-marketplace price comparison across 12 Russian and Chinese marketplaces without API keys
 - **[everyinfra/everyinfra-agent-plugins](https://github.com/everyinfra/everyinfra-agent-plugins)** - Public data from 100+ platforms, web search, CAPTCHA solving
-- **[ZhuLinsen/alphasift](https://github.com/ZhuLinsen/alphasift/tree/main/.github/skills/alphasift)** - Multi-market quantitative stock screener (7 exchanges), red-flag filing guardrails, 250-day Walk-Forward pattern audit, and STDIO MCP skill
+- **[ZhuLinsen/alphasift](https://github.com/ZhuLinsen/alphasift/tree/main/.github/skills/alphasift)** - Quantitative stock screener across seven exchanges with filing guardrails
 - **[CSS-Electronics/cansub-reverse-engineering](https://github.com/CSS-Electronics/can-bus-reverse-engineering-skills/tree/master/.claude/skills/cansub-reverse-engineering)** - Reverse engineer CAN bus signals into DBC files
 - **[obendidi/trackflow](https://github.com/obendidi/trackflow/tree/main/skills/trackflow)** - Local Apache-2.0 ONNX video object tracking, search, and Parquet export
 - **[mims-harvard/ToolUniverse](https://github.com/mims-harvard/ToolUniverse/tree/main/skills)** - Biomedical research skills for drug discovery, oncology and rare disease
