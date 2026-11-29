@@ -1841,6 +1841,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[orwa-mahmoud/nightshift](https://github.com/orwa-mahmoud/nightshift)** - Punch list, clock-out gate and receipts for long agent runs
 - **[momentic-ai/skills](https://github.com/momentic-ai/skills)** - Write, run, and repair Momentic browser and mobile E2E tests
 - **[awss1i/checking-a-page](https://github.com/awss1i/assay/tree/main/plugins/assay/skills/checking-a-page)** - Check a web page by driving every control in Chromium
+- **[gfargo/tui-design-skill](https://github.com/gfargo/tui-design-skill)** - Design and review clean, professional terminal UIs and CLIs
 - **[SandeepAi369/agent-first-browse](https://github.com/SandeepAi369/Agent-first-browse/tree/main/.claude/skills/agent-first-browse)** - Token-efficient Playwright browser automation skill and zero-API MCP server
 - **[BingoWon/apple-dev-docs](https://github.com/BingoWon/apple-rag-mcp/tree/main/skills/apple-dev-docs)** - Search Apple developer docs and WWDC transcripts via MCP/CLI
 - **[Innei/ryugi](https://github.com/Innei/ryugi)** - Interactive artboards, design docs and reviews for coding agents
