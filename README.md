@@ -1833,6 +1833,8 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[momentic-ai/skills](https://github.com/momentic-ai/skills)** - Write, run, and repair Momentic browser and mobile E2E tests
 - **[awss1i/checking-a-page](https://github.com/awss1i/assay/tree/main/plugins/assay/skills/checking-a-page)** - Check a web page by driving every control in Chromium
 
+- **[Tomsabay/dialectic-agent-kit](https://github.com/Tomsabay/dialectic-agent-kit)** - Zero-dependency Python neuro-symbolic guardrails for multi-agent debugging and code-review harnesses: 0-token `±4`-line verbatim source-citation verifier, deterministic `≤25`-line consensus fast-path router + stack lock, and Git anti-leakage + prompt CI linter (MIT)
+
 </details>
 
 <details>
