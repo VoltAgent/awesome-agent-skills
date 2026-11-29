@@ -1600,6 +1600,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[adkit/ads-skills](https://github.com/adkit/ads-skills)** - Create, edit and report on campaigns across eight ad platforms
 - **[everyinfra/seo-skills](https://github.com/everyinfra/seo-skills)** - Open-source SEO and GEO audits, keyword and SERP research
 - **[akii-technologies-ltd/schema-markup](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/tree/main/skills/schema-markup)** - Write and check JSON-LD markup for a web page
+- **[gomarble-ai/marketing-agent](https://github.com/gomarble-ai/marketing-agent)** - Analyze and manage Meta and Google Ads via GoMarble MCP
 
 </details>
 
@@ -1833,6 +1834,8 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[momentic-ai/skills](https://github.com/momentic-ai/skills)** - Write, run, and repair Momentic browser and mobile E2E tests
 - **[awss1i/checking-a-page](https://github.com/awss1i/assay/tree/main/plugins/assay/skills/checking-a-page)** - Check a web page by driving every control in Chromium
 - **[off-grid-ai/skills](https://github.com/off-grid-ai/skills)** - 49 skills for testing, design review, refactoring and deploys
+- **[hyper-elements/hyper-elements](https://github.com/hyper-elements/hyper-elements/tree/main/skills/hyper-elements)** - Write emails, pages, PDFs and images as React components
+- **[hyper-elements/email-testing](https://github.com/hyper-elements/hyper-elements/tree/main/skills/email-testing)** - Preview and check any HTML email in Outlook and Gmail
 
 </details>
 
