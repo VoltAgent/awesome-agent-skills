@@ -1955,6 +1955,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[everyinfra/everyinfra-agent-plugins](https://github.com/everyinfra/everyinfra-agent-plugins)** - Public data from 100+ platforms, web search, CAPTCHA solving
 
 </details>
+- **[Balanov/pact](https://github.com/Balanov/pact)** - PACT - a verifiable payment-trail contract for agents (quote, consent, commit, receipt): the spec, the conformance vectors and an offline verifier in one repo.
 
 <details>
 <summary><h3 style="display:inline">n8n Automation</h3></summary>
@@ -1981,7 +1982,6 @@ Before installing or using any Agent Skill, review potential security risks and 
 
 Recommended tools:
 
-- [PACT](https://github.com/Balanov/pact) - PACT - verifiable agent payment trail (skill) for agents. Ships SKILL.md, the spec and conformance vectors.
 - [Synk Skill Security Scanner](https://github.com/snyk/agent-scan)
 - [Agent Trust Hub](https://ai.gendigital.com/agent-trust-hub)
 
