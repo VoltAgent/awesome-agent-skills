@@ -2039,6 +2039,12 @@ Agent skills can include prompt injections, tool poisoning, hidden malware paylo
 | [mblode/agent-skills](https://github.com/mblode/agent-skills) | Nobody ships AI slop on purpose. These skills make sure you don't. UI audits, typography, docs, PR review, and releases. `npx skills add mblode/agent-skills` |
 
 
+## Tools & Utilities
+
+- [SkillSignal Cross-Agent Converter](https://skill-signal.org/tools/converter) - Free, client-side converter between `SKILL.md`, Cursor `.mdc`, Windsurf rules, `AGENTS.md`, GitHub Copilot instructions, and Cline with automatic YAML frontmatter completion.
+- [SkillSignal Security & Permission Linter](https://skill-signal.org/tools/scanner) - Browser-only static risk scanner for `SKILL.md` and agent rules (flags destructive shell commands, credential reads, outbound requests, and prompt injection).
+
+
 ## Skill Quality Standards
 
 As the ecosystem grows, consistent quality helps agents discover and use skills reliably. The following references and criteria keep the bar high.
