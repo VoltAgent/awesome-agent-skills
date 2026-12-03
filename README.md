@@ -473,6 +473,22 @@ Official skills by Venice.ai for the Venice API.
 </details>
 
 <details>
+<summary><h3 style="display:inline">Skills by Qovery</h3></summary>
+
+Official skills from Qovery for deploying and operating apps on Kubernetes in your own cloud.
+
+- **[Qovery/qovery](https://github.com/Qovery/qovery-skills/tree/main/qovery)** - Routes Qovery requests and handles everyday operations
+- **[Qovery/qovery-onboard](https://github.com/Qovery/qovery-skills/tree/main/qovery-onboard)** - Guided setup of Qovery on your cloud or cluster
+- **[Qovery/qovery-deploy](https://github.com/Qovery/qovery-skills/tree/main/qovery-deploy)** - Deploy apps, databases and Helm charts via Qovery
+- **[Qovery/qovery-troubleshoot](https://github.com/Qovery/qovery-skills/tree/main/qovery-troubleshoot)** - Diagnose and fix Qovery deployment failures
+- **[Qovery/qovery-preview](https://github.com/Qovery/qovery-skills/tree/main/qovery-preview)** - Create per-PR preview environments on Qovery
+- **[Qovery/qovery-terraform](https://github.com/Qovery/qovery-skills/tree/main/qovery-terraform)** - Generate Terraform from an existing Qovery setup
+- **[Qovery/qovery-optimize](https://github.com/Qovery/qovery-skills/tree/main/qovery-optimize)** - Right-size Qovery workloads and estimate cloud cost
+- **[Qovery/qovery-support](https://github.com/Qovery/qovery-skills/tree/main/qovery-support)** - Answers common Qovery operations questions from support history
+
+</details>
+
+<details>
 <summary><h3 style="display:inline">Skills by Netlify Team</h3></summary>
 
 - **[netlify/netlify-functions](https://officialskills.sh/netlify/skills/netlify-functions)** - Build serverless API endpoints and background tasks
