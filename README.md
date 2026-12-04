@@ -1990,6 +1990,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[obendidi/trackflow](https://github.com/obendidi/trackflow/tree/main/skills/trackflow)** - Local Apache-2.0 ONNX video object tracking, search, and Parquet export
 - **[mims-harvard/ToolUniverse](https://github.com/mims-harvard/ToolUniverse/tree/main/skills)** - Biomedical research skills for drug discovery, oncology and rare disease
 - **[alexgaoth/find-reverse-engineered](https://github.com/alexgaoth/awesome-reverse-engineered/tree/main/plugin/skills/find-reverse-engineered)** - Find open-source reverse-engineered tools for closed apps and devices
+- **[Tivrin/tivrin-job-search](https://github.com/Tivrin/tivrin-claude-cursor-skills/tree/main/skills/tivrin-job-search)** - Live global job search across 600,000+ direct-employer roles, employer-stated salary benchmarks, and ATS resume-vs-JD matching via zero-auth MCP and OpenAPI 3.1
 
 </details>
 
