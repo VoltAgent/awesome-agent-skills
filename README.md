@@ -1690,6 +1690,8 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[kcy4334-lgtm/translate-book-arxiv](https://github.com/kcy4334-lgtm/translate-book-arxiv)** - Translate arXiv papers into print-ready editions from their LaTeX source
 - **[helloo1568/slidemuse](https://github.com/helloo1568/slidemuse)** - Turn PDFs and papers into styled slides
 
+- **[Ezra-Zhao/long-doc-distill](https://github.com/Ezra-Zhao/agent-skills-zh/tree/main/skills/long-doc-distill)** - Chunk long documents into verifiable, resumable summaries
+
 </details>
 
 <details>
@@ -1859,6 +1861,9 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[hyper-elements/hyper-elements](https://github.com/hyper-elements/hyper-elements/tree/main/skills/hyper-elements)** - Write emails, pages, PDFs and images as React components
 - **[hyper-elements/email-testing](https://github.com/hyper-elements/hyper-elements/tree/main/skills/email-testing)** - Preview and check any HTML email in Outlook and Gmail
 
+- **[Ezra-Zhao/transcript-verify](https://github.com/Ezra-Zhao/agent-skills-zh/tree/main/skills/transcript-verify)** - Verify transcripts against source with true similarity scoring
+- **[Ezra-Zhao/cross-model-review](https://github.com/Ezra-Zhao/agent-skills-zh/tree/main/skills/cross-model-review)** - Independent cross-model review gate before publishing anything
+
 </details>
 
 <details>
@@ -1903,6 +1908,8 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[qingsongcui/contextcore](https://github.com/qingsongcui/ContextCore)** - Cross-agent session relay and source-cited memory across coding assistants
 - **[hussi9/skill-router](https://github.com/hussi9/skill-router)** - Routes each Claude Code prompt to the right installed skill
 - **[Protocol-zero-0/compound-memory](https://github.com/Protocol-zero-0/compound-memory/tree/main/skills/compound-memory)** - Cross-session, cross-machine long-term memory for Claude Code and Codex
+
+- **[Ezra-Zhao/memory-ledger-hygiene](https://github.com/Ezra-Zhao/agent-skills-zh/tree/main/skills/memory-ledger-hygiene)** - Keep agent memory ledgers consistent, deduplicated, auditable
 
 </details>
 
@@ -1990,6 +1997,8 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[obendidi/trackflow](https://github.com/obendidi/trackflow/tree/main/skills/trackflow)** - Local Apache-2.0 ONNX video object tracking, search, and Parquet export
 - **[mims-harvard/ToolUniverse](https://github.com/mims-harvard/ToolUniverse/tree/main/skills)** - Biomedical research skills for drug discovery, oncology and rare disease
 - **[alexgaoth/find-reverse-engineered](https://github.com/alexgaoth/awesome-reverse-engineered/tree/main/plugin/skills/find-reverse-engineered)** - Find open-source reverse-engineered tools for closed apps and devices
+
+- **[Ezra-Zhao/multilingual-localize](https://github.com/Ezra-Zhao/agent-skills-zh/tree/main/skills/multilingual-localize)** - Localize content across languages with consistency checks
 
 </details>
 
