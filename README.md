@@ -1858,6 +1858,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[off-grid-ai/skills](https://github.com/off-grid-ai/skills)** - 49 skills for testing, design review, refactoring and deploys
 - **[hyper-elements/hyper-elements](https://github.com/hyper-elements/hyper-elements/tree/main/skills/hyper-elements)** - Write emails, pages, PDFs and images as React components
 - **[hyper-elements/email-testing](https://github.com/hyper-elements/hyper-elements/tree/main/skills/email-testing)** - Preview and check any HTML email in Outlook and Gmail
+- **[melonbuild/skill](https://github.com/melonbuild/skill)** - Convert Figma designs and full canvases into production UI code
 
 </details>
 
