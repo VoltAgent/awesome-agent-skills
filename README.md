@@ -2006,6 +2006,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[danoszz/penthera](https://github.com/danoszz/penthera/tree/main/skills/penthera)** - Offline rule-based security checks for repos, dependencies and agent configs
 
 </details>
+- [lonyness/gpt6-prompt-dovahzul](https://github.com/lonyness/gpt6-prompt-dovahzul) - Codex-dialect prompt architect skill with anti-compaction disk ledger, 13 scenario skeletons, and mechanical prompt linter/reconciler scripts
 
 
 
