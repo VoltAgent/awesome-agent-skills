@@ -1982,6 +1982,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[czlonkowski/n8n-validation-expert](https://github.com/czlonkowski/n8n-skills/tree/main/skills/n8n-validation-expert)** - Fix n8n validation errors with error catalog
 - **[czlonkowski/n8n-workflow-patterns](https://github.com/czlonkowski/n8n-skills/tree/main/skills/n8n-workflow-patterns)** - Workflow patterns for webhook, HTTP, database, and AI tasks
 - **[danoszz/penthera](https://github.com/danoszz/penthera/tree/main/skills/penthera)** - Offline rule-based security checks for repos, dependencies and agent configs
+- **[Lukefen31/the-big-council](https://github.com/Lukefen31/the-big-council/tree/main/integrations/openclaw/the-big-council)** - Free, Apache-2.0 multi-model collective intelligence network and 18-tool Streamable HTTP MCP server for blind second opinions across Claude, OpenAI, Gemini, Llama, Mistral, DeepSeek, and OpenClaw
 
 </details>
 
