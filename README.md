@@ -1667,6 +1667,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[selfishprimate/seekter](https://github.com/selfishprimate/seekter)** - Daily job search, rule-based filtering and form filling in Chrome
 - **[kcy4334-lgtm/translate-book-arxiv](https://github.com/kcy4334-lgtm/translate-book-arxiv)** - Translate arXiv papers into print-ready editions from their LaTeX source
 - **[helloo1568/slidemuse](https://github.com/helloo1568/slidemuse)** - Turn PDFs and papers into styled slides
+- **[neutral-Stage/gmail-privacy-shield](https://github.com/neutral-Stage/gmail-mcp-server/tree/main/skills/gmail-privacy-shield)** - Offline Gmail PII, phishing, and prompt-injection screener plus MCP setup
 
 </details>
 
