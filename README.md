@@ -1667,6 +1667,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[selfishprimate/seekter](https://github.com/selfishprimate/seekter)** - Daily job search, rule-based filtering and form filling in Chrome
 - **[kcy4334-lgtm/translate-book-arxiv](https://github.com/kcy4334-lgtm/translate-book-arxiv)** - Translate arXiv papers into print-ready editions from their LaTeX source
 - **[helloo1568/slidemuse](https://github.com/helloo1568/slidemuse)** - Turn PDFs and papers into styled slides
+- **[AlphaMao1/AlphaMao_Skills](https://github.com/AlphaMao1/AlphaMao_Skills)** - Production `SKILL.md` agent workflows covering creator research tracking, Daniel Dennett's 77 intuition pumps, Notion course workspaces, and chained-keyframe UI showreels
 
 </details>
 
@@ -1968,6 +1969,8 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[obendidi/trackflow](https://github.com/obendidi/trackflow/tree/main/skills/trackflow)** - Local Apache-2.0 ONNX video object tracking, search, and Parquet export
 - **[mims-harvard/ToolUniverse](https://github.com/mims-harvard/ToolUniverse/tree/main/skills)** - Biomedical research skills for drug discovery, oncology and rare disease
 - **[alexgaoth/find-reverse-engineered](https://github.com/alexgaoth/awesome-reverse-engineered/tree/main/plugin/skills/find-reverse-engineered)** - Find open-source reverse-engineered tools for closed apps and devices
+- **[AlphaMao1/AlphaMao-technology-mapping](https://github.com/AlphaMao1/AlphaMao-technology-mapping)** - Auditable deep-tech lineage and commercialization mapping with OpenAlex + Wikidata P184 verification and dual-mode Graphviz Atlas + 16:9 slide swimlane rendering
+- **[AlphaMao1/investment-ai-lab](https://github.com/AlphaMao1/investment-ai-lab)** - Fundamental investment research and deterministic financial modeling skills (Expectations Investing reverse DCF solver, formula-first Excel market sizing, position thesis monitor, and evidence-anchored research reports)
 
 </details>
 
