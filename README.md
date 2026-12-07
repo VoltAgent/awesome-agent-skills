@@ -1968,6 +1968,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[obendidi/trackflow](https://github.com/obendidi/trackflow/tree/main/skills/trackflow)** - Local Apache-2.0 ONNX video object tracking, search, and Parquet export
 - **[mims-harvard/ToolUniverse](https://github.com/mims-harvard/ToolUniverse/tree/main/skills)** - Biomedical research skills for drug discovery, oncology and rare disease
 - **[alexgaoth/find-reverse-engineered](https://github.com/alexgaoth/awesome-reverse-engineered/tree/main/plugin/skills/find-reverse-engineered)** - Find open-source reverse-engineered tools for closed apps and devices
+- **[founden-bot/almighty-3d-mcp](https://github.com/founden-bot/almighty-3d-mcp/tree/main/skills/almighty-3d)** - 3D game asset pipelines (GLB, FBX, USDZ, VRM, Mixamo), verified Godot 4/Unity/Unreal Engine 5/Babylon.js/three.js animation import code, and Almighty Studio prompt prep via keyless remote MCP.
 
 </details>
 
