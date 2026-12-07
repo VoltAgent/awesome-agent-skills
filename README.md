@@ -1881,6 +1881,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[qingsongcui/contextcore](https://github.com/qingsongcui/ContextCore)** - Cross-agent session relay and source-cited memory across coding assistants
 - **[hussi9/skill-router](https://github.com/hussi9/skill-router)** - Routes each Claude Code prompt to the right installed skill
 - **[Protocol-zero-0/compound-memory](https://github.com/Protocol-zero-0/compound-memory/tree/main/skills/compound-memory)** - Cross-session, cross-machine long-term memory for Claude Code and Codex
+- **[avalonreset/cto-legends](https://github.com/avalonreset/cto-legends/tree/main/skills/cto-legends)** - Single-skill CLI router loading isolated agent modules on demand
 
 </details>
 
