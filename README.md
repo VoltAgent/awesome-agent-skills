@@ -1858,6 +1858,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[off-grid-ai/skills](https://github.com/off-grid-ai/skills)** - 49 skills for testing, design review, refactoring and deploys
 - **[hyper-elements/hyper-elements](https://github.com/hyper-elements/hyper-elements/tree/main/skills/hyper-elements)** - Write emails, pages, PDFs and images as React components
 - **[hyper-elements/email-testing](https://github.com/hyper-elements/hyper-elements/tree/main/skills/email-testing)** - Preview and check any HTML email in Outlook and Gmail
+- **[CLYEH/agy-harnessless](https://github.com/CLYEH/agy-harnessless/tree/main/plugins/agy/codex-skills)** - Zero-dependency bridge and 5 portable Agent Skills to invoke the official Antigravity CLI (`agy`) for hardened read-only reviews, adversarial critique, multimodal offload, and cross-workspace session resume
 
 </details>
 
