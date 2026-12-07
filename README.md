@@ -1968,6 +1968,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[obendidi/trackflow](https://github.com/obendidi/trackflow/tree/main/skills/trackflow)** - Local Apache-2.0 ONNX video object tracking, search, and Parquet export
 - **[mims-harvard/ToolUniverse](https://github.com/mims-harvard/ToolUniverse/tree/main/skills)** - Biomedical research skills for drug discovery, oncology and rare disease
 - **[alexgaoth/find-reverse-engineered](https://github.com/alexgaoth/awesome-reverse-engineered/tree/main/plugin/skills/find-reverse-engineered)** - Find open-source reverse-engineered tools for closed apps and devices
+- **[quicknode/build-web3](https://github.com/quicknode/agent-plugins/tree/main/plugins/build-web3/skills/build-web3)** - Build Web3 apps end-to-end: choose a chain, architecture, stack, and data layer, with optional Quicknode RPC, Streams, and Webhooks across 70+ chains
 
 </details>
 
