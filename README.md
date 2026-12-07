@@ -1836,6 +1836,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[off-grid-ai/skills](https://github.com/off-grid-ai/skills)** - 49 skills for testing, design review, refactoring and deploys
 - **[hyper-elements/hyper-elements](https://github.com/hyper-elements/hyper-elements/tree/main/skills/hyper-elements)** - Write emails, pages, PDFs and images as React components
 - **[hyper-elements/email-testing](https://github.com/hyper-elements/hyper-elements/tree/main/skills/email-testing)** - Preview and check any HTML email in Outlook and Gmail
+- **[bradley0710/shipvet](https://github.com/bradley0710/shipvet)** - Zero-dependency local pre-flight security, slopsquatting, OpenAPI, IaC, and MCP rug-pull audit skill (`SKILL.md`) and 6-tool stdio MCP server
 
 </details>
 
