@@ -1836,6 +1836,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[off-grid-ai/skills](https://github.com/off-grid-ai/skills)** - 49 skills for testing, design review, refactoring and deploys
 - **[hyper-elements/hyper-elements](https://github.com/hyper-elements/hyper-elements/tree/main/skills/hyper-elements)** - Write emails, pages, PDFs and images as React components
 - **[hyper-elements/email-testing](https://github.com/hyper-elements/hyper-elements/tree/main/skills/email-testing)** - Preview and check any HTML email in Outlook and Gmail
+- **[komako-workshop/stringers](https://github.com/komako-workshop/stringers/tree/main/skills/stringers)** - Full-lifecycle indie mobile app skill: 15-DB market research MCP, 301 iOS UI styles (DESIGN.md), 100 60fps SwiftUI/Expo motions, 166 paywall flows, 1,000 ASO storefronts, 814 evergreen ads, and offline App Store preflight
 
 </details>
 
