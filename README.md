@@ -1985,6 +1985,13 @@ Official skills published by Cypress to help create, maintain, understand, and f
 
 </details>
 
+<details>
+<summary><h3 style="display:inline">Finance, Payments & Crypto</h3></summary>
+
+- **[IMBAwallet/imba-agent](https://github.com/IMBAwallet/agent-mcp/tree/main/skills/imba-agent)** - Official MIT agent skill & MCP server for prepaid virtual Visa/Mastercard cards, 150+ country travel eSIMs, and ~20,000 digital gift cards funded with USDT/TON/BTC (`npx skills add IMBAwallet/agent-mcp --skill imba-agent`).
+
+</details>
+
 
 
 
