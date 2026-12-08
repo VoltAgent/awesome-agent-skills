@@ -1584,6 +1584,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[backtrue/thinkwithblack-skill](https://github.com/backtrue/thinkwithblack-skill)** - 365 bilingual marketing workflows for ads, pricing, and customer retention.
 - **[ColinGPT9/clips-kitty](https://github.com/ColinGPT9/clips-studio/tree/main/skills/clips-kitty)** - Turn long videos into captioned vertical clips locally
 - **[gomarble-ai/marketing-agent](https://github.com/gomarble-ai/marketing-agent)** - Analyze and manage Meta and Google Ads via GoMarble MCP
+- **[Virlo-AI/social-media-skills](https://github.com/Virlo-AI/social-media-skills)** - 17 Agent Skills for TikTok, Instagram Reels, and YouTube Shorts outlier detection, trending sounds, hook extraction, competitor teardowns, and short-form script generation via Virlo API
 
 </details>
 
