@@ -73,7 +73,6 @@ The most contributed Agent Skills repository, built and maintained together with
 | [Garry Tan (gstack)](#skills-by-garry-tan-gstack) | [Notion](#skills-by-notion) | [Resend](#skills-by-resend) | [Addy Osmani (Web Quality)](#skills-by-addy-osmani-web-quality) |
 | [MongoDB](#skills-by-mongodb) | [Kim Barrett (Advertising)](#advertising-skills-by-kim-barrett) | [Apollo GraphQL](#skills-by-apollo-graphql) | [Auth0](#skills-by-auth0) |
 | [Brave](#skills-by-brave) | [Browserbase](#skills-by-browserbase) | [CodeRabbit](#skills-by-coderabbit) | [Coinbase](#skills-by-coinbase) |
-- **[staticbox-co/staticbox](https://github.com/staticbox-co/staticbox/tree/main/skills/staticbox)** - Give any AI agent its own always-on Chrome browser on a fixed US residential IP with persistent logins, password/2FA vault, live takeover, and remote MCP.
 | [Datadog Labs](#skills-by-datadog-labs) | [Firebase](#skills-by-firebase) | [Flutter](#skills-by-flutter) | [Venice.ai](#skills-by-veniceai) |
 | [Red Hat](#skills-by-redhat) | [Community](#community-skills) | [Redis](#skills-by-redis) | [NVIDIA](#skills-by-nvidia) |
 | [Google Cloud](#skills-by-google-cloud) | [Quality Standards](#skill-quality-standards) |  |  |
@@ -1018,6 +1017,15 @@ Official browser automation skills from the Browserbase team. Covers headless br
 - **[browserbase/functions](https://officialskills.sh/browserbase/skills/functions)** - Deploy browser automation scripts as serverless cloud functions
 - **[browserbase/search](https://officialskills.sh/browserbase/skills/search)** - Search the web via the Browserbase API with structured results
 - **[browserbase/ui-test](https://officialskills.sh/browserbase/skills/ui-test)** - Run adversarial UI tests by analyzing git diffs in a real browser
+
+</details>
+
+<details>
+<summary><h3 style="display:inline">Skills by StaticBox</h3></summary>
+
+Official agent browser skill from StaticBox for giving AI agents a dedicated always-on Chrome on a fixed US residential IP with persistent logins, password/2FA vault, live takeover, and remote MCP.
+
+- **[staticbox-co/staticbox](https://github.com/staticbox-co/staticbox/tree/main/skills/staticbox)** - Give any AI agent an always-on desktop Chrome on a fixed US home IP via MCP, REST, or CDP
 
 </details>
 
