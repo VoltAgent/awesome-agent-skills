@@ -1988,6 +1988,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 
 
 
+- **[Kitchen ABM Skills](https://github.com/Kitchen-Technologies/abm-skills)** - 120 account-based marketing skills for B2B SaaS: buying committee mapping, ad creative strategy, intent signal prioritisation, multi-channel playbooks (LinkedIn, Google, Meta), and 15+ industry verticals. *By [@Kitchen-Technologies](https://github.com/Kitchen-Technologies)*
 ## 🔒 Security Notice
 
 Skills in this list are curated, not audited. They may be updated, modified, or replaced by their original maintainers at any time after being added here.
