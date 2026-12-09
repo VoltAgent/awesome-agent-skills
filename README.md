@@ -736,6 +736,7 @@ Domain-specific knowledge for Azure SDK and Microsoft AI Foundry development. 13
 - **[microsoft/azure-keyvault-keys-rust](https://officialskills.sh/microsoft/skills/azure-keyvault-keys-rust)** - Key Vault cryptographic key management
 - **[microsoft/azure-keyvault-secrets-rust](https://officialskills.sh/microsoft/skills/azure-keyvault-secrets-rust)** - Key Vault secret storage
 - **[microsoft/azure-storage-blob-rust](https://officialskills.sh/microsoft/skills/azure-storage-blob-rust)** - Blob object storage client
+- **[priaansh-gupta/beast-search](https://github.com/priaansh-gupta/beast-search)** - Zero-dependency Rust stealth web search, BoringSSL fetch, HTML-to-Markdown extraction, and 930-char MCP server (`skills/beast-search/SKILL.md`).
 
 ### TypeScript Skills
 
