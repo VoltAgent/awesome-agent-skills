@@ -1298,7 +1298,7 @@ Official skills from the Flutter team covering layouts, state, navigation, nativ
 Official Agent Skills by Kling AI (`@klingai-tech`) for video, image, and audio generation, Motion Control choreography, and reusable Element management (`npx skills add klingai-tech/skills`).
 
 - **[klingai-tech/skills](https://github.com/klingai-tech/skills)** - Official Kling CLI & Agent Skill for image, video, audio, and `skill_catalog` workflows
-- **[klingai-tech/kling-ai](https://github.com/klingai-tech/claude-plugin/tree/main/skills/kling-ai)** - Core Kling AI MCP skill for prompt planning, task orchestration, and credits via `https://kling.ai/mcp`
+- **[klingai-tech/kling-ai](https://github.com/klingai-tech/claude-plugin/tree/main/skills/kling-ai)** - Core Kling AI MCP skill for prompt planning, task orchestration, and credits via `https://kling.ai/mcp/plugin`
 - **[klingai-tech/kling-ai-generate-image](https://github.com/klingai-tech/claude-plugin/tree/main/skills/kling-ai-generate-image)** - Image generation and reference-based editing workflows on Kling AI
 - **[klingai-tech/kling-ai-generate-video](https://github.com/klingai-tech/claude-plugin/tree/main/skills/kling-ai-generate-video)** - Multi-shot storyboarding, image-to-video, Omni-Reference, and Motion Control workflows
 - **[klingai-tech/kling-ai-generate-audio](https://github.com/klingai-tech/claude-plugin/tree/main/skills/kling-ai-generate-audio)** - Text-to-audio, video audio editing, and voice library management
