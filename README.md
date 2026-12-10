@@ -1969,6 +1969,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[mims-harvard/ToolUniverse](https://github.com/mims-harvard/ToolUniverse/tree/main/skills)** - Biomedical research skills for drug discovery, oncology and rare disease
 - **[alexgaoth/find-reverse-engineered](https://github.com/alexgaoth/awesome-reverse-engineered/tree/main/plugin/skills/find-reverse-engineered)** - Find open-source reverse-engineered tools for closed apps and devices
 
+- **[kayee-rgb/plot-party-microdrama](https://github.com/kayee-rgb/plot-party-mcp/tree/main/skills/plot-party-microdrama)** - Cost-gated 9:16 microdrama storyboarding, character-locked multi-shot video, and dialogue audio via Plot Party's hosted MCP
 </details>
 
 <details>
