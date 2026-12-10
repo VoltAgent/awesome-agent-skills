@@ -1667,6 +1667,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[selfishprimate/seekter](https://github.com/selfishprimate/seekter)** - Daily job search, rule-based filtering and form filling in Chrome
 - **[kcy4334-lgtm/translate-book-arxiv](https://github.com/kcy4334-lgtm/translate-book-arxiv)** - Translate arXiv papers into print-ready editions from their LaTeX source
 - **[helloo1568/slidemuse](https://github.com/helloo1568/slidemuse)** - Turn PDFs and papers into styled slides
+- **[Shomiko/kickinpon](https://github.com/Shomiko/Kick-inPon.skill)** - Browse, chain, install agent workflows with sources and reports
 
 </details>
 
@@ -1836,6 +1837,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[off-grid-ai/skills](https://github.com/off-grid-ai/skills)** - 49 skills for testing, design review, refactoring and deploys
 - **[hyper-elements/hyper-elements](https://github.com/hyper-elements/hyper-elements/tree/main/skills/hyper-elements)** - Write emails, pages, PDFs and images as React components
 - **[hyper-elements/email-testing](https://github.com/hyper-elements/hyper-elements/tree/main/skills/email-testing)** - Preview and check any HTML email in Outlook and Gmail
+- **[Shomiko/3sessions-vibecoding-workflow](https://github.com/Shomiko/3sessions_VibeCoding_workflow)** - Plan, build, independently accept AI coding work in three sessions
 
 </details>
 
