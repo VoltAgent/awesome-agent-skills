@@ -1503,6 +1503,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 
 <details>
 <summary><h3 style="display:inline">Marketing</h3></summary>
+- **[Yanglane2021/llm-video-analysis-skill](https://github.com/Yanglane2021/llm-video-analysis-skill)** - Cloud short-video analysis, speech transcription, timestamped scene/keyframe breakdown, and shooting script drafting via LLMAnalyzeVideo
 
 - **[BrianRWagner/ai-marketing-claude-code-skills](https://github.com/BrianRWagner/ai-marketing-claude-code-skills)** - 17 marketing frameworks for cold outreach, homepage audit, social cards, and more
 - **[AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo)** - Universal SEO skill for comprehensive website analysis and optimization
