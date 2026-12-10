@@ -1990,6 +1990,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 
 ## 🔒 Security Notice
 
+- [x402.fored.id](https://x402.fored.id/) - 366 pay-per-call Base USDC (`x402` v2) DevSecOps, DNS/TLS, GitHub & SEO audit tools exposed via Streamable HTTP MCP (`https://x402.fored.id/mcp`) with a free 10s web scanner at [fored.id/audit](https://fored.id/audit).
 Skills in this list are curated, not audited. They may be updated, modified, or replaced by their original maintainers at any time after being added here.
 
 Before installing or using any Agent Skill, review potential security risks and validate the source yourself.
