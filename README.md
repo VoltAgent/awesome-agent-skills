@@ -75,7 +75,7 @@ The most contributed Agent Skills repository, built and maintained together with
 | [Brave](#skills-by-brave) | [Browserbase](#skills-by-browserbase) | [CodeRabbit](#skills-by-coderabbit) | [Coinbase](#skills-by-coinbase) |
 | [Datadog Labs](#skills-by-datadog-labs) | [Firebase](#skills-by-firebase) | [Flutter](#skills-by-flutter) | [Venice.ai](#skills-by-veniceai) |
 | [Red Hat](#skills-by-redhat) | [Community](#community-skills) | [Redis](#skills-by-redis) | [NVIDIA](#skills-by-nvidia) |
-| [Google Cloud](#skills-by-google-cloud) | [Quality Standards](#skill-quality-standards) |  |  |
+| [Google Cloud](#skills-by-google-cloud) | [Kling AI](#skills-by-kling-ai) | [Quality Standards](#skill-quality-standards) |  |
 
 <br/>
 
@@ -1289,6 +1289,19 @@ Official skills from the Flutter team covering layouts, state, navigation, nativ
 - **[MiniMax-AI/pptx-generator](https://officialskills.sh/MiniMax-AI/skills/pptx-generator)** - Create and edit PowerPoint presentations from scratch with PptxGenJS
 - **[MiniMax-AI/minimax-xlsx](https://officialskills.sh/MiniMax-AI/skills/minimax-xlsx)** - Create, read, analyze, and validate Excel/spreadsheet files with zero format loss
 - **[MiniMax-AI/minimax-docx](https://officialskills.sh/MiniMax-AI/skills/minimax-docx)** - Professional DOCX document creation and editing using OpenXML SDK
+
+</details>
+
+<details>
+<summary><h3 style="display:inline">Skills by Kling AI</h3></summary>
+
+Official Agent Skills by Kling AI (`@klingai-tech`) for video, image, and audio generation, Motion Control choreography, and reusable Element management (`npx skills add klingai-tech/skills`).
+
+- **[klingai-tech/skills](https://github.com/klingai-tech/skills)** - Official Kling CLI & Agent Skill for image, video, audio, and `skill_catalog` workflows
+- **[klingai-tech/kling-ai](https://github.com/klingai-tech/claude-plugin/tree/main/skills/kling-ai)** - Core Kling AI MCP skill for prompt planning, task orchestration, and credits via `https://kling.ai/mcp`
+- **[klingai-tech/kling-ai-generate-image](https://github.com/klingai-tech/claude-plugin/tree/main/skills/kling-ai-generate-image)** - Image generation and reference-based editing workflows on Kling AI
+- **[klingai-tech/kling-ai-generate-video](https://github.com/klingai-tech/claude-plugin/tree/main/skills/kling-ai-generate-video)** - Multi-shot storyboarding, image-to-video, Omni-Reference, and Motion Control workflows
+- **[klingai-tech/kling-ai-generate-audio](https://github.com/klingai-tech/claude-plugin/tree/main/skills/kling-ai-generate-audio)** - Text-to-audio, video audio editing, and voice library management
 
 </details>
 
