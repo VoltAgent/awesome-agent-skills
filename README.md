@@ -1503,6 +1503,15 @@ Official skills published by Cypress to help create, maintain, understand, and f
 
 </details>
 
+<details>
+<summary><h3 style="display:inline">Skills by daily.dev</h3></summary>
+
+Official skills and Claude Code plugin published by the daily.dev team.
+
+- **[dailydotdev/daily](https://github.com/dailydotdev/daily)** - Personalized developer feed, post search, discussions and bookmarks for agents
+
+</details>
+
 
 ### Community Skills
 
