@@ -1599,6 +1599,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[gomarble-ai/marketing-agent](https://github.com/gomarble-ai/marketing-agent)** - Analyze and manage Meta and Google Ads via GoMarble MCP
 - **[bmz404/ReelCue](https://github.com/bmz404/ReelCue)** - Scores videos with reference-guided original music and timed sound effects.
 - **[akseolabs-seo/seo-coach](https://github.com/akseolabs-seo/seo-coach)** - Beginner SEO coaching on your own site, step by step
+- **[Melvynx/video-agent-skills](https://github.com/Melvynx/video-agent-skills)** - Script, edit and publish short-form and YouTube videos
 
 </details>
 
