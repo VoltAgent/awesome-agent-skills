@@ -2013,6 +2013,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[samvallad33/vestige-guardrails](https://github.com/samvallad33/vestige/tree/main/skills/vestige-guardrails)** - Blocks destructive shell commands and stores cross-session codebase memory.
 
 </details>
+- [lonyness/gpt6-prompt-dovahzul](https://github.com/lonyness/gpt6-prompt-dovahzul) - Codex-dialect prompt architect skill with anti-compaction disk ledger, 13 scenario skeletons, and mechanical prompt linter/reconciler scripts
 
 
 
