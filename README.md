@@ -1899,6 +1899,8 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[mintdotgg/mint-threejs-skills](https://github.com/mintdotgg/mint-threejs-skills)** - Build Three.js apps and games with Mint MCP 3D assets
 - **[sendbird/sendbird-client-plugin](https://github.com/sendbird/sendbird-client-plugin)** - Sendbird Chat, UIKit and Calls for iOS, Android and React
 
+- **[founden-bot/suprsonic-skills](https://github.com/founden-bot/suprsonic-skills)** - Unified web search (Google SERP & Maps), clean Markdown scraping, email verification, and company enrichment skill + remote MCP server (`https://suprsonic.ai/v1/mcp`) with one API key (product-embedded use).
+
 </details>
 
 <details>
