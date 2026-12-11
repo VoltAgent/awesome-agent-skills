@@ -1800,6 +1800,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[gal-a/qikly](https://github.com/gal-a/qikly/tree/main/.claude/skills/qikly)** - Writes pytest suites from criteria the coding agent never sees
 - **[supercorp-ai/supercov](https://github.com/supercorp-ai/supercov/tree/main/plugins/supercov/skills/supercov)** - Measure test coverage and write tests for untested code
 - **[prisma/skills](https://github.com/prisma/skills)** - Official Prisma skills: ORM, Postgres, Compute and migrations
+- **[NovaCode37/claude-security-skills](https://github.com/NovaCode37/claude-security-skills)** - Eight security review skills: secrets, Python SAST, vulnerable dependencies, Dockerfiles, HTTP headers, CORS, JWTs and prompt injection, standard library only and also runnable in CI
 - **[edonadei/evaluate-skill](https://github.com/edonadei/caliper/tree/main/skills/evaluate-skill)** - Measures skill reliability with repeated runs, with and without it
 - **[tushaarmehtaa/tushar-skills](https://github.com/tushaarmehtaa/tushar-skills)** - 34 workflow skills for deploys, outreach, fundraising, specs, launches
 - **[oil-oil/oil-ui](https://github.com/oil-oil/oil-ui)** - Unlock AI design potential through UI exploration and visual review
@@ -1852,6 +1853,8 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[hyper-elements/hyper-elements](https://github.com/hyper-elements/hyper-elements/tree/main/skills/hyper-elements)** - Write emails, pages, PDFs and images as React components
 - **[hyper-elements/email-testing](https://github.com/hyper-elements/hyper-elements/tree/main/skills/email-testing)** - Preview and check any HTML email in Outlook and Gmail
 - **[educlopez/ui-craft](https://github.com/educlopez/ui-craft)** - Design judgment for AI agents: detects generic UI, scores screens
+- **[mvanhorn/printing-press](https://github.com/mvanhorn/cli-printing-press/tree/main/skills/printing-press)** - Generates agent-first Go CLIs and MCP servers for any API
+- **[mostafasudo/worktree-compose](https://github.com/mostafasudo/worktree-compose/blob/main/SKILL.md)** - Run an isolated Docker Compose stack per git worktree
 - **[openqodex/openqodex](https://github.com/openqodex/openqodex/tree/main/skills/openqodex)** - Pre-push code review: scanners plus a separate reviewer
 - **[funboy322/avoid-ai-design](https://github.com/funboy322/avoid-ai-design)** - Audits AI-generated frontend for 90 design tells, with a scanner
 - **[AThevon/genjutsu](https://github.com/AThevon/genjutsu)** - Motion, design systems and whole websites for Web, Android, SwiftUI
