@@ -1680,6 +1680,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[selfishprimate/seekter](https://github.com/selfishprimate/seekter)** - Daily job search, rule-based filtering and form filling in Chrome
 - **[kcy4334-lgtm/translate-book-arxiv](https://github.com/kcy4334-lgtm/translate-book-arxiv)** - Translate arXiv papers into print-ready editions from their LaTeX source
 - **[helloo1568/slidemuse](https://github.com/helloo1568/slidemuse)** - Turn PDFs and papers into styled slides
+- **[shsunmoonlee/transcribe-audio](https://github.com/shsunmoonlee/transcribe-agent/tree/main/skills/transcribe-audio)** - Find who said what and exactly when in any recording
 
 </details>
 
