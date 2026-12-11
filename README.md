@@ -2027,7 +2027,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[ouxxyy/ouba-classmate](https://github.com/ouxxyy/ouba-classmate)** - Career skills: deterministic resume-JD matching, mock interviews, employer checks
 - **[awesome-aeco/awesome-aeco](https://github.com/awesome-aeco/Awesome-AECO/tree/main/skills/awesome-aeco)** - Finds existing open-source AECO tools before you build new ones
 - **[nospicyplease/amazon-ppc-advanced-skills](https://github.com/nospicyplease/amazon-ppc-advanced-skills)** - Amazon Ads PPC diagnosis, growth planning and search-term harvesting
-- **[Hithink-Tech-Org/ThsFund-Skill](https://github.com/Hithink-Tech-Org/ThsFund-Skill)** - China OTC mutual fund portfolio queries and automated trading
+- **[Hithink-Tech-Org/ThsFund-Skill](https://github.com/Hithink-Tech-Org/ThsFund-Skill)** - Query portfolios and trade Chinese mutual funds through iFund
 
 </details>
 
