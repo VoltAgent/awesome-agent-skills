@@ -180,7 +180,7 @@ Production-grade Agent Skills for every major test automation framework, maintai
 - **[testmu-ai/jasmine-skill](https://github.com/LambdaTest/agent-skills/tree/main/jasmine-skill)** - Generate Jasmine BDD tests in JavaScript with spies and async support
 - **[testmu-ai/jest-skill](https://github.com/LambdaTest/agent-skills/tree/main/jest-skill)** - Generate Jest unit and integration tests in JS/TS with mocking and snapshots
 - **[testmu-ai/junit-5-skill](https://github.com/LambdaTest/agent-skills/tree/main/junit-5-skill)** - Generate JUnit 5 unit and integration tests in Java with Mockito
-- **[testmu-ai/kanecli-skill](https://github.com/LambdaTest/agent-skills/tree/main/kanecli-skill)** - Generate and run browser tests from natural-language objectives via kane-cli
+- **[testmu-ai/kane-cli](https://github.com/LambdaTest/kane-cli/tree/main/.agents/skills/kane-cli)** - Generate and run browser tests from natural-language objectives via kane-cli
 - **[testmu-ai/karma-skill](https://github.com/LambdaTest/agent-skills/tree/main/karma-skill)** - Generate Karma test-runner configs for browser-based JS testing
 - **[testmu-ai/laravel-dusk-skill](https://github.com/LambdaTest/agent-skills/tree/main/laravel-dusk-skill)** - Generate Laravel Dusk Chrome-based browser tests in PHP
 - **[testmu-ai/lettuce-skill](https://github.com/LambdaTest/agent-skills/tree/main/lettuce-skill)** - Generate Lettuce BDD tests for Python (legacy; prefer Behave)
@@ -366,6 +366,19 @@ Production-grade Agent Skills for every major test automation framework, maintai
 - **[clickhouse/clickhouse-architecture-advisor](https://officialskills.sh/clickhouse/skills/clickhouse-architecture-advisor)** - Design ClickHouse architectures and translate best practices into workload-specific decisions
 - **[clickhouse/clickhousectl-cloud-deploy](https://officialskills.sh/clickhouse/skills/clickhousectl-cloud-deploy)** - Deploy to ClickHouse Cloud and migrate from local setups with clickhousectl
 - **[clickhouse/clickhousectl-local-dev](https://officialskills.sh/clickhouse/skills/clickhousectl-local-dev)** - Spin up a local ClickHouse development environment from zero with clickhousectl
+
+</details>
+
+<details>
+<summary><h3 style="display:inline">Skills by PostgresAI</h3></summary>
+
+- **[postgres-ai/postgres-migrations](https://github.com/postgres-ai/postgresai/tree/main/skills/postgres-migrations)** - Zero-downtime PostgreSQL 17-19 schema migrations, lock-safe DDL, batched backfills, and major upgrades
+- **[postgres-ai/postgres-query-tuning](https://github.com/postgres-ai/postgresai/tree/main/skills/postgres-query-tuning)** - Diagnose and optimize slow PostgreSQL queries using EXPLAIN (ANALYZE, BUFFERS), indexes, and pg_stat_statements
+- **[postgres-ai/postgres-schema-design](https://github.com/postgres-ai/postgresai/tree/main/skills/postgres-schema-design)** - Design OLTP and analytical PostgreSQL schemas (keys, types, partitioning, JSONB, RLS)
+- **[postgres-ai/postgres-operations](https://github.com/postgres-ai/postgresai/tree/main/skills/postgres-operations)** - Production PostgreSQL operations: VACUUM/autovacuum, bloat, wraparound, locks, WAL, replication, and PITR
+- **[postgres-ai/postgres-testing](https://github.com/postgres-ai/postgresai/tree/main/skills/postgres-testing)** - Verify PostgreSQL migrations, DDL lock modes, and query plans before production deployment
+- **[postgres-ai/postgres-hacking](https://github.com/postgres-ai/postgresai/tree/main/skills/postgres-hacking)** - PostgreSQL C core internals, catalog/lock-mode verification, and patch development
+- **[postgres-ai/postgresai](https://github.com/postgres-ai/postgresai/tree/main/skills/postgresai)** - PostgresAI Monitoring v4, DuckDB SQL telemetry, and automated database checkups
 
 </details>
 
@@ -1584,6 +1597,8 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[backtrue/thinkwithblack-skill](https://github.com/backtrue/thinkwithblack-skill)** - 365 bilingual marketing workflows for ads, pricing, and customer retention.
 - **[ColinGPT9/clips-kitty](https://github.com/ColinGPT9/clips-studio/tree/main/skills/clips-kitty)** - Turn long videos into captioned vertical clips locally
 - **[gomarble-ai/marketing-agent](https://github.com/gomarble-ai/marketing-agent)** - Analyze and manage Meta and Google Ads via GoMarble MCP
+- **[bmz404/ReelCue](https://github.com/bmz404/ReelCue)** - Scores videos with reference-guided original music and timed sound effects.
+- **[akseolabs-seo/seo-coach](https://github.com/akseolabs-seo/seo-coach)** - Beginner SEO coaching on your own site, step by step
 - **[Melvynx/video-agent-skills](https://github.com/Melvynx/video-agent-skills)** - Script, edit and publish short-form and YouTube videos
 
 </details>
@@ -1668,6 +1683,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[selfishprimate/seekter](https://github.com/selfishprimate/seekter)** - Daily job search, rule-based filtering and form filling in Chrome
 - **[kcy4334-lgtm/translate-book-arxiv](https://github.com/kcy4334-lgtm/translate-book-arxiv)** - Translate arXiv papers into print-ready editions from their LaTeX source
 - **[helloo1568/slidemuse](https://github.com/helloo1568/slidemuse)** - Turn PDFs and papers into styled slides
+- **[Heyvhuang/coordinator](https://github.com/Heyvhuang/copybook-skills/tree/main/standalone/coordinator)** - Run several Claude or Codex agents as one delivery team
 
 </details>
 
@@ -1754,7 +1770,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[agiwhitelist/auteur](https://github.com/agiwhitelist/auteur)** - Builds websites gated by an anti-slop linter and motion QA
 - **[JasonColapietro/suede-creator-skills](https://github.com/JasonColapietro/suede-creator-skills)** - Design, UI polish, code review grading, AI evals, SEO audits.
 - **[superdesigndev/superdesign-skill](https://github.com/superdesigndev/superdesign-skill)** - Creates design systems from existing codebases and iterates UI drafts
-- **[krisyangdev/motionboard](https://github.com/krisyangdev/motionboard/tree/main/skills/motionboard)** - Make product launch films from 38 Apple/Linear-style shot recipes.
+- **[krisyangdev/motionboard](https://github.com/krisyangdev/motionboard/tree/main/skills/motionboard)** - Make launch videos from 100+ HyperFrames motion-design shot recipes
 - **[Maksim-Burtsev/simple-man](https://github.com/Maksim-Burtsev/simple-man)** - Strips praise, recaps and filler from agent answers while keeping every fact you act on: findings carry location and fix, refusals carry the safe procedure, tutorials stay long-form. Benchmarked on 1,793 preregistered live calls with raw records committed. Works with Claude Code, Codex, Gemini CLI, Cursor
 - **[aeonfun/aeon](https://github.com/aeonfun/aeon)** - 70+ Claude Code skills + autonomous GitHub Actions agent framework
 - **[KhazP/vibe-coding-prompt-template](https://github.com/KhazP/vibe-coding-prompt-template)** - Plan MVPs into PRD, tech design, and AGENTS.md
@@ -1786,6 +1802,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[gal-a/qikly](https://github.com/gal-a/qikly/tree/main/.claude/skills/qikly)** - Writes pytest suites from criteria the coding agent never sees
 - **[supercorp-ai/supercov](https://github.com/supercorp-ai/supercov/tree/main/plugins/supercov/skills/supercov)** - Measure test coverage and write tests for untested code
 - **[prisma/skills](https://github.com/prisma/skills)** - Official Prisma skills: ORM, Postgres, Compute and migrations
+- **[NovaCode37/claude-security-skills](https://github.com/NovaCode37/claude-security-skills)** - Eight security review skills: secrets, Python SAST, vulnerable dependencies, Dockerfiles, HTTP headers, CORS, JWTs and prompt injection, standard library only and also runnable in CI
 - **[edonadei/evaluate-skill](https://github.com/edonadei/caliper/tree/main/skills/evaluate-skill)** - Measures skill reliability with repeated runs, with and without it
 - **[tushaarmehtaa/tushar-skills](https://github.com/tushaarmehtaa/tushar-skills)** - 34 workflow skills for deploys, outreach, fundraising, specs, launches
 - **[oil-oil/oil-ui](https://github.com/oil-oil/oil-ui)** - Unlock AI design potential through UI exploration and visual review
@@ -1810,7 +1827,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[0design/unslop-skill](https://github.com/0design/unslop-skill)** - Audit plugin for Claude Code and Codex
 - **[swiftlysingh/excalidraw-cli](https://github.com/swiftlysingh/excalidraw-cli/tree/main/skills/excalidraw-cli)** - Turn text, JSON, or Graphviz DOT into editable Excalidraw diagrams
 - **[kyy-logs/code-review-gate-skill](https://github.com/kyy-logs/code-review-gate-skill)** - Evidence-backed static code review with a JSON-derived merge gate
-- **[laulauraluo/ai-code-review-triage](https://github.com/laulauraluo/ai-code-review-triage)** - Three-pass review workflow for AI-generated pull requests
+- **[laulauraluo/looks-good-to-ai](https://github.com/laulauraluo/looks-good-to-ai)** - Three-pass review workflow for AI-generated pull requests
 - **[thedesignproject/agentic-design-systems](https://github.com/thedesignproject/agent-skills/tree/main/skills/agentic-design-systems)** - Scaffolds AI-readable design systems for agents
 - **[nodemaven/skills](https://github.com/nodemaven/skills)** - Residential proxies, Google search scraping, proxy benchmarking and troubleshooting
 - **[KyungHwanKim-devs/kubegap](https://github.com/KyungHwanKim-devs/kubegap)** - Read-only Kubernetes operations gap audit with Markdown report
@@ -1837,6 +1854,19 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[off-grid-ai/skills](https://github.com/off-grid-ai/skills)** - 49 skills for testing, design review, refactoring and deploys
 - **[hyper-elements/hyper-elements](https://github.com/hyper-elements/hyper-elements/tree/main/skills/hyper-elements)** - Write emails, pages, PDFs and images as React components
 - **[hyper-elements/email-testing](https://github.com/hyper-elements/hyper-elements/tree/main/skills/email-testing)** - Preview and check any HTML email in Outlook and Gmail
+- **[educlopez/ui-craft](https://github.com/educlopez/ui-craft)** - Design judgment for AI agents: detects generic UI, scores screens
+- **[rootsiemen/loophole-security-scan](https://github.com/rootsiemen/loophole/tree/main/skills/loophole-security-scan)** - Run Loophole SAST scans, triage findings, fix and verify
+- **[redhat-et/ripwire](https://github.com/redhat-et/ripwire/tree/main/skills)** - Ranked call-graph map, blast radius and quality-delta checks for agents
+- **[mvanhorn/printing-press](https://github.com/mvanhorn/cli-printing-press/tree/main/skills/printing-press)** - Generates agent-first Go CLIs and MCP servers for any API
+- **[mostafasudo/worktree-compose](https://github.com/mostafasudo/worktree-compose/blob/main/SKILL.md)** - Run an isolated Docker Compose stack per git worktree
+- **[openqodex/openqodex](https://github.com/openqodex/openqodex/tree/main/skills/openqodex)** - Pre-push code review: scanners plus a separate reviewer
+- **[funboy322/avoid-ai-design](https://github.com/funboy322/avoid-ai-design)** - Audits AI-generated frontend for 90 design tells, with a scanner
+- **[AThevon/genjutsu](https://github.com/AThevon/genjutsu)** - Motion, design systems and whole websites for Web, Android, SwiftUI
+- **[DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)** - Simplify code by stripping unnecessary complexity
+- **[goodnight000/api-anything](https://github.com/goodnight000/api-anything/tree/main/skills/api-anything)** - Call websites as JSON APIs instead of driving a browser
+- **[Nimbleway/web-router](https://github.com/Nimbleway/webrouter/tree/main/skills/web-router)** - Search, read and research the web; search works keyless
+- **[ai-driven-dev/framework](https://github.com/ai-driven-dev/framework)** - AI-Driven Development framework: from idea to draft pull request
+- **[Makson179/bello](https://github.com/Makson179/Bello/tree/main/plugins/bello)** - Delegate coding to Bello with supervisor, reviewer and adversary roles
 
 </details>
 
@@ -1882,6 +1912,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[qingsongcui/contextcore](https://github.com/qingsongcui/ContextCore)** - Cross-agent session relay and source-cited memory across coding assistants
 - **[hussi9/skill-router](https://github.com/hussi9/skill-router)** - Routes each Claude Code prompt to the right installed skill
 - **[Protocol-zero-0/compound-memory](https://github.com/Protocol-zero-0/compound-memory/tree/main/skills/compound-memory)** - Cross-session, cross-machine long-term memory for Claude Code and Codex
+- **[cocoindex-io/ccc](https://github.com/cocoindex-io/cocoindex-code/tree/main/skills/ccc)** - AST-based semantic code search and incremental indexing for coding agents
 
 </details>
 
@@ -1913,7 +1944,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[materials-simulation-skills](https://github.com/HeshamFS/materials-simulation-skills)** - Agent skills for computational materials science: numerical stability, time-stepping, linear solvers, mesh generation, simulation validation, parameter optimization, and post-processing
 - **[Ericyoung-183/alpha-insights](https://github.com/Ericyoung-183/alpha-insights)** - Harness-enforced business research for Claude Code and Codex
 - **[takechanman1228/claude-ecom](https://github.com/takechanman1228/claude-ecom)** - Ecommerce CSV to business review with KPI decomposition
-- **[talkstream/ru-text](https://github.com/talkstream/ru-text)** - Russian text quality: ~1,040 rules for typography, info-style, editorial, UX writing, business correspondence. Cross-platform: Claude Code, Codex CLI, Gemini CLI, Cursor.
+- **[talkstream/ru-text](https://github.com/talkstream/ru-text)** - Proofreads Russian text: typography, bureaucratese, AI-writing tells; scores 0–10
 - **[helius-labs/helius-skills](https://github.com/helius-labs/core-ai/tree/main/helius-skills)** - Ship Solana apps end-to-end; transaction sending, asset queries, real-time streaming, token swaps, prediction markets, browser wallets, and deep research into protocol internals all powered by Helius APIs, DFlow trading, and Phantom wallet integrations
 - **[meodai/skill.color-expert](https://github.com/meodai/skill.color-expert)** - Color science expert skill with 286K words of reference material covering OKLCH/OKLAB, palette generation, accessibility/contrast, color naming, pigment mixing, and historical color theory
 - **[aklofas/kicad-happy](https://github.com/aklofas/kicad-happy)** - AI-powered KiCad electronics design review and analysis
@@ -1969,6 +2000,9 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[obendidi/trackflow](https://github.com/obendidi/trackflow/tree/main/skills/trackflow)** - Local Apache-2.0 ONNX video object tracking, search, and Parquet export
 - **[mims-harvard/ToolUniverse](https://github.com/mims-harvard/ToolUniverse/tree/main/skills)** - Biomedical research skills for drug discovery, oncology and rare disease
 - **[alexgaoth/find-reverse-engineered](https://github.com/alexgaoth/awesome-reverse-engineered/tree/main/plugin/skills/find-reverse-engineered)** - Find open-source reverse-engineered tools for closed apps and devices
+- **[Azhi-ss/academic-figure-skills](https://github.com/Azhi-ss/academic-figure-skills)** - 3-skill pack for publication-ready academic figures and architecture diagrams: grounds structure in repos/papers (`fig-analyze`), renders and visually audits with 3+1 style profiles (`fig-draw`), and exports editable PowerPoint with native text boxes (`fig-pptx`)
+- **[c2g-dev/city2graph](https://github.com/c2g-dev/city2graph/tree/main/skills/city2graph)** - Build and analyse urban, street, transit, and spatial graphs
+- **[wedsamuel1230/embedded-engineering-skills](https://github.com/wedsamuel1230/embedded-engineering-skills)** - 27 embedded engineering skills covering bring-up, power rails, EMC, OTA and production test
 
 </details>
 
@@ -1983,6 +2017,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[czlonkowski/n8n-validation-expert](https://github.com/czlonkowski/n8n-skills/tree/main/skills/n8n-validation-expert)** - Fix n8n validation errors with error catalog
 - **[czlonkowski/n8n-workflow-patterns](https://github.com/czlonkowski/n8n-skills/tree/main/skills/n8n-workflow-patterns)** - Workflow patterns for webhook, HTTP, database, and AI tasks
 - **[danoszz/penthera](https://github.com/danoszz/penthera/tree/main/skills/penthera)** - Offline rule-based security checks for repos, dependencies and agent configs
+- **[samvallad33/vestige-guardrails](https://github.com/samvallad33/vestige/tree/main/skills/vestige-guardrails)** - Blocks destructive shell commands and stores cross-session codebase memory.
 
 </details>
 
