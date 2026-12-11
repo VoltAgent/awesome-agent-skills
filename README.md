@@ -2008,6 +2008,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[Azhi-ss/academic-figure-skills](https://github.com/Azhi-ss/academic-figure-skills)** - 3-skill pack for publication-ready academic figures and architecture diagrams: grounds structure in repos/papers (`fig-analyze`), renders and visually audits with 3+1 style profiles (`fig-draw`), and exports editable PowerPoint with native text boxes (`fig-pptx`)
 - **[c2g-dev/city2graph](https://github.com/c2g-dev/city2graph/tree/main/skills/city2graph)** - Build and analyse urban, street, transit, and spatial graphs
 - **[wedsamuel1230/embedded-engineering-skills](https://github.com/wedsamuel1230/embedded-engineering-skills)** - 27 embedded engineering skills covering bring-up, power rails, EMC, OTA and production test
+- **[ouxxyy/ouba-classmate](https://github.com/ouxxyy/ouba-classmate)** - Career skills: deterministic resume-JD matching, mock interviews, employer checks
 
 </details>
 
