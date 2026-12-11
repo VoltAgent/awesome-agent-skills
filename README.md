@@ -1885,6 +1885,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[mearlhq/mearl](https://github.com/mearlhq/mearl/tree/main/skills/mearl)** - Automate logged-in Chrome, live-mock APIs, control desktop and mobile
 - **[TencentEdgeOne/edgeone-makers-tools](https://github.com/TencentEdgeOne/edgeone-makers-tools)** - Build and deploy full-stack apps to EdgeOne Makers
 - **[TestSprite/testsprite-verify](https://github.com/TestSprite/testsprite-cli/blob/main/skills/testsprite-verify.skill.md)** - Runs TestSprite end-to-end tests after each feature lands
+- **[lusor-ai/skills](https://github.com/lusor-ai/lusor/tree/main/skills)** - Phone app skills for agents on real iPhone and Android
 
 </details>
 
