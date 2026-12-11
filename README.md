@@ -1683,6 +1683,8 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[helloo1568/slidemuse](https://github.com/helloo1568/slidemuse)** - Turn PDFs and papers into styled slides
 - **[Heyvhuang/coordinator](https://github.com/Heyvhuang/copybook-skills/tree/main/standalone/coordinator)** - Run several Claude or Codex agents as one delivery team
 
+- **[Ezra-Zhao/long-doc-distill](https://github.com/Ezra-Zhao/agent-skills-zh/tree/main/skills/long-doc-distill)** - Chunk long documents into verifiable, resumable summaries
+
 </details>
 
 <details>
@@ -1861,6 +1863,9 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[funboy322/avoid-ai-design](https://github.com/funboy322/avoid-ai-design)** - Audits AI-generated frontend for 90 design tells, with a scanner
 - **[AThevon/genjutsu](https://github.com/AThevon/genjutsu)** - Motion, design systems and whole websites for Web, Android, SwiftUI
 
+- **[Ezra-Zhao/transcript-verify](https://github.com/Ezra-Zhao/agent-skills-zh/tree/main/skills/transcript-verify)** - Verify transcripts against source with true similarity scoring
+- **[Ezra-Zhao/cross-model-review](https://github.com/Ezra-Zhao/agent-skills-zh/tree/main/skills/cross-model-review)** - Independent cross-model review gate before publishing anything
+
 </details>
 
 <details>
@@ -1906,6 +1911,8 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[hussi9/skill-router](https://github.com/hussi9/skill-router)** - Routes each Claude Code prompt to the right installed skill
 - **[Protocol-zero-0/compound-memory](https://github.com/Protocol-zero-0/compound-memory/tree/main/skills/compound-memory)** - Cross-session, cross-machine long-term memory for Claude Code and Codex
 - **[cocoindex-io/ccc](https://github.com/cocoindex-io/cocoindex-code/tree/main/skills/ccc)** - AST-based semantic code search and incremental indexing for coding agents
+
+- **[Ezra-Zhao/memory-ledger-hygiene](https://github.com/Ezra-Zhao/agent-skills-zh/tree/main/skills/memory-ledger-hygiene)** - Keep agent memory ledgers consistent, deduplicated, auditable
 
 </details>
 
@@ -1996,6 +2003,8 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[Azhi-ss/academic-figure-skills](https://github.com/Azhi-ss/academic-figure-skills)** - 3-skill pack for publication-ready academic figures and architecture diagrams: grounds structure in repos/papers (`fig-analyze`), renders and visually audits with 3+1 style profiles (`fig-draw`), and exports editable PowerPoint with native text boxes (`fig-pptx`)
 - **[c2g-dev/city2graph](https://github.com/c2g-dev/city2graph/tree/main/skills/city2graph)** - Build and analyse urban, street, transit, and spatial graphs
 - **[wedsamuel1230/embedded-engineering-skills](https://github.com/wedsamuel1230/embedded-engineering-skills)** - 27 embedded engineering skills covering bring-up, power rails, EMC, OTA and production test
+
+- **[Ezra-Zhao/multilingual-localize](https://github.com/Ezra-Zhao/agent-skills-zh/tree/main/skills/multilingual-localize)** - Localize content across languages with consistency checks
 
 </details>
 
