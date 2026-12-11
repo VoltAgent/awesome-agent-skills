@@ -370,6 +370,19 @@ Production-grade Agent Skills for every major test automation framework, maintai
 </details>
 
 <details>
+<summary><h3 style="display:inline">Skills by PostgresAI</h3></summary>
+
+- **[postgres-ai/postgres-migrations](https://github.com/postgres-ai/postgresai/tree/main/skills/postgres-migrations)** - Zero-downtime PostgreSQL 17-19 schema migrations, lock-safe DDL, batched backfills, and major upgrades
+- **[postgres-ai/postgres-query-tuning](https://github.com/postgres-ai/postgresai/tree/main/skills/postgres-query-tuning)** - Diagnose and optimize slow PostgreSQL queries using EXPLAIN (ANALYZE, BUFFERS), indexes, and pg_stat_statements
+- **[postgres-ai/postgres-schema-design](https://github.com/postgres-ai/postgresai/tree/main/skills/postgres-schema-design)** - Design OLTP and analytical PostgreSQL schemas (keys, types, partitioning, JSONB, RLS)
+- **[postgres-ai/postgres-operations](https://github.com/postgres-ai/postgresai/tree/main/skills/postgres-operations)** - Production PostgreSQL operations: VACUUM/autovacuum, bloat, wraparound, locks, WAL, replication, and PITR
+- **[postgres-ai/postgres-testing](https://github.com/postgres-ai/postgresai/tree/main/skills/postgres-testing)** - Verify PostgreSQL migrations, DDL lock modes, and query plans before production deployment
+- **[postgres-ai/postgres-hacking](https://github.com/postgres-ai/postgresai/tree/main/skills/postgres-hacking)** - PostgreSQL C core internals, catalog/lock-mode verification, and patch development
+- **[postgres-ai/postgresai](https://github.com/postgres-ai/postgresai/tree/main/skills/postgresai)** - PostgresAI Monitoring v4, DuckDB SQL telemetry, and automated database checkups
+
+</details>
+
+<details>
 <summary><h3 style="display:inline">Skills by Remotion</h3></summary>
 
 - **[remotion-dev/remotion](https://officialskills.sh/remotion-dev/skills/remotion)** - Programmatic video creation with React
