@@ -1612,6 +1612,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[Melvynx/video-agent-skills](https://github.com/Melvynx/video-agent-skills)** - Script, edit and publish short-form and YouTube videos
 - **[ScrapeAtlas/social-media-agent-skills](https://github.com/ScrapeAtlas/social-media-agent-skills)** - Social media research skills: outlier posts, comment mining, ads, influencers
 
+- **[FlicLabs/mcpmails-mcp](https://github.com/FlicLabs/mcpmails-mcp)** - Send real physical USPS mail (postcards, First-Class & Certified Mail, MICR checks, EDDM) and run tracked QR direct-mail ABM end-to-end from AI agents via MCP, HTTP x402 Base USDC, or Stripe
 </details>
 
 <details>
