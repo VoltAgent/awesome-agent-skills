@@ -1861,6 +1861,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[funboy322/avoid-ai-design](https://github.com/funboy322/avoid-ai-design)** - Audits AI-generated frontend for 90 design tells, with a scanner
 - **[AThevon/genjutsu](https://github.com/AThevon/genjutsu)** - Motion, design systems and whole websites for Web, Android, SwiftUI
 - **[DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)** - Simplify code by stripping unnecessary complexity
+- **[goodnight000/api-anything](https://github.com/goodnight000/api-anything/tree/main/skills/api-anything)** - Call websites as JSON APIs instead of driving a browser
 
 </details>
 
