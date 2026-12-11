@@ -2011,6 +2011,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[czlonkowski/n8n-workflow-patterns](https://github.com/czlonkowski/n8n-skills/tree/main/skills/n8n-workflow-patterns)** - Workflow patterns for webhook, HTTP, database, and AI tasks
 - **[danoszz/penthera](https://github.com/danoszz/penthera/tree/main/skills/penthera)** - Offline rule-based security checks for repos, dependencies and agent configs
 - **[samvallad33/vestige-guardrails](https://github.com/samvallad33/vestige/tree/main/skills/vestige-guardrails)** - Blocks destructive shell commands and stores cross-session codebase memory.
+- **[stqnbapxao-source/structmint-automation](https://github.com/stqnbapxao-source/structmint-b2b-automation-kit/tree/main/skills/structmint-automation)** - Spend capped Apify PDF Whisper WebP Excel automation skills
 
 </details>
 
