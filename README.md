@@ -1883,6 +1883,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[JerryLiu369/agent-web-search](https://github.com/JerryLiu369/agent-web-search/tree/main/skills/agent-web-search)** - Multi-provider web search CLI, MCP server, and skill
 - **[mearlhq/mearl](https://github.com/mearlhq/mearl/tree/main/skills/mearl)** - Automate logged-in Chrome, live-mock APIs, control desktop and mobile
 - **[TencentEdgeOne/edgeone-makers-tools](https://github.com/TencentEdgeOne/edgeone-makers-tools)** - Build and deploy full-stack apps to EdgeOne Makers
+- **[TestSprite/testsprite-verify](https://github.com/TestSprite/testsprite-cli/blob/main/skills/testsprite-verify.skill.md)** - Runs TestSprite end-to-end tests after each feature lands
 
 </details>
 
