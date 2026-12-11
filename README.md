@@ -1862,6 +1862,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[AThevon/genjutsu](https://github.com/AThevon/genjutsu)** - Motion, design systems and whole websites for Web, Android, SwiftUI
 - **[DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)** - Simplify code by stripping unnecessary complexity
 - **[goodnight000/api-anything](https://github.com/goodnight000/api-anything/tree/main/skills/api-anything)** - Call websites as JSON APIs instead of driving a browser
+- **[Nimbleway/web-router](https://github.com/Nimbleway/webrouter/tree/main/skills/web-router)** - Search, read and research the web; search works keyless
 
 </details>
 
