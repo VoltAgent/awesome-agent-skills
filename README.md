@@ -211,6 +211,11 @@ Production-grade Agent Skills for every major test automation framework, maintai
 - **[testmu-ai/webdriverio-skill](https://github.com/LambdaTest/agent-skills/tree/main/webdriverio-skill)** - Generate WebdriverIO (WDIO) automation tests in JavaScript or TypeScript
 - **[testmu-ai/xcuitest-skill](https://github.com/LambdaTest/agent-skills/tree/main/xcuitest-skill)** - Generate XCUITest UI tests for iOS/iPadOS apps in Swift
 - **[testmu-ai/xunit-skill](https://github.com/LambdaTest/agent-skills/tree/main/xunit-skill)** - Generate xUnit.net tests in C# with Fact/Theory and FluentAssertions
+- **[testmu-ai/kane-test-intent](https://github.com/LambdaTest/kane-testing-skills/tree/main/skills/kane-test-intent)** - Turn a ticket into acceptance criteria before writing tests
+- **[testmu-ai/kane-write-e2e](https://github.com/LambdaTest/kane-testing-skills/tree/main/skills/kane-write-e2e)** - Write E2E tests in the repo's existing framework
+- **[testmu-ai/kane-run](https://github.com/LambdaTest/kane-testing-skills/tree/main/skills/kane-run)** - Run checks and report only real runner results
+- **[testmu-ai/kane-failure-triage](https://github.com/LambdaTest/kane-testing-skills/tree/main/skills/kane-failure-triage)** - Classify failing tests without weakening assertions
+- **[testmu-ai/kane-pr-evidence](https://github.com/LambdaTest/kane-testing-skills/tree/main/skills/kane-pr-evidence)** - Write the "Tested" section of a pull request
 
 </details>
 
