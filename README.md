@@ -1853,6 +1853,8 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[hyper-elements/hyper-elements](https://github.com/hyper-elements/hyper-elements/tree/main/skills/hyper-elements)** - Write emails, pages, PDFs and images as React components
 - **[hyper-elements/email-testing](https://github.com/hyper-elements/hyper-elements/tree/main/skills/email-testing)** - Preview and check any HTML email in Outlook and Gmail
 - **[educlopez/ui-craft](https://github.com/educlopez/ui-craft)** - Design judgment for AI agents: detects generic UI, scores screens
+- **[rootsiemen/loophole-security-scan](https://github.com/rootsiemen/loophole/tree/main/skills/loophole-security-scan)** - Run Loophole SAST scans, triage findings, fix and verify
+- **[redhat-et/ripwire](https://github.com/redhat-et/ripwire/tree/main/skills)** - Ranked call-graph map, blast radius and quality-delta checks for agents
 - **[mvanhorn/printing-press](https://github.com/mvanhorn/cli-printing-press/tree/main/skills/printing-press)** - Generates agent-first Go CLIs and MCP servers for any API
 - **[mostafasudo/worktree-compose](https://github.com/mostafasudo/worktree-compose/blob/main/SKILL.md)** - Run an isolated Docker Compose stack per git worktree
 - **[openqodex/openqodex](https://github.com/openqodex/openqodex/tree/main/skills/openqodex)** - Pre-push code review: scanners plus a separate reviewer
