@@ -1878,6 +1878,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[khasky/awesome-agent-skills](https://github.com/khasky/awesome-agent-skills)** - 50 skills for code review, audits, testing, debugging and git
 - **[suzhe-ai/suzhe-ui](https://github.com/suzhe-ai/suzhe-ui/tree/main/skills/suzhe-ui)** - Minimalist web UI design skill with two layout registers
 - **[wasp-lang/wasp-agent-plugins](https://github.com/wasp-lang/wasp-agent-plugins)** - Official skills and plugins for building full-stack Wasp apps
+- **[JerryLiu369/agent-web-search](https://github.com/JerryLiu369/agent-web-search/tree/main/skills/agent-web-search)** - Multi-provider web search CLI, MCP server, and skill
 
 </details>
 
