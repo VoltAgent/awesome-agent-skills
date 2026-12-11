@@ -2016,6 +2016,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[wedsamuel1230/embedded-engineering-skills](https://github.com/wedsamuel1230/embedded-engineering-skills)** - 27 embedded engineering skills covering bring-up, power rails, EMC, OTA and production test
 - **[ouxxyy/ouba-classmate](https://github.com/ouxxyy/ouba-classmate)** - Career skills: deterministic resume-JD matching, mock interviews, employer checks
 - **[awesome-aeco/awesome-aeco](https://github.com/awesome-aeco/Awesome-AECO/tree/main/skills/awesome-aeco)** - Finds existing open-source AECO tools before you build new ones
+- **[nospicyplease/amazon-ppc-advanced-skills](https://github.com/nospicyplease/amazon-ppc-advanced-skills)** - Amazon Ads PPC diagnosis, growth planning and search-term harvesting
 
 </details>
 
