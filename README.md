@@ -1898,6 +1898,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[lusor-ai/skills](https://github.com/lusor-ai/lusor/tree/main/skills)** - Phone app skills for agents on real iPhone and Android
 - **[mintdotgg/mint-threejs-skills](https://github.com/mintdotgg/mint-threejs-skills)** - Build Three.js apps and games with Mint MCP 3D assets
 - **[sendbird/sendbird-client-plugin](https://github.com/sendbird/sendbird-client-plugin)** - Sendbird Chat, UIKit and Calls for iOS, Android and React
+- **[deepdotspace/deepspace](https://github.com/deepdotspace/deepspace-skill/tree/main/skills/deepspace)** - Build and deploy real-time full-stack apps on DeepSpace
 
 </details>
 
