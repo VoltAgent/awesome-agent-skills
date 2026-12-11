@@ -1685,6 +1685,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[helloo1568/slidemuse](https://github.com/helloo1568/slidemuse)** - Turn PDFs and papers into styled slides
 - **[Heyvhuang/coordinator](https://github.com/Heyvhuang/copybook-skills/tree/main/standalone/coordinator)** - Run several Claude or Codex agents as one delivery team
 - **[Krocean/ppt-html](https://github.com/Krocean/PPHTML-BD)** - Live HTML pages running inside PowerPoint slide shows
+- **[eph5xx/tweakidea](https://github.com/eph5xx/tweakidea)** - Evaluate startup ideas across 14 dimensions with cited research
 
 </details>
 
