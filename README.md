@@ -2041,6 +2041,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[Hithink-Tech-Org/ThsFund-Skill](https://github.com/Hithink-Tech-Org/ThsFund-Skill)** - Query portfolios and trade Chinese mutual funds through iFund
 - **[watchingyourback1/ai-video-pricing](https://github.com/watchingyourback1/ai-video-pricing-index/tree/main/skills/ai-video-pricing)** - Live AI video pricing, retry clip costs, and MCP
 
+- **[muranwirebaugh-cmyk/oursmeme](https://github.com/muranwirebaugh-cmyk/oursmeme-agent-skills/tree/main/skills/oursmeme)** - Non-custodial BNB Chain perp trading skills via Pyth and MCP
 </details>
 
 <details>
