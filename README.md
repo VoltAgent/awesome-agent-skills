@@ -1860,6 +1860,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[openqodex/openqodex](https://github.com/openqodex/openqodex/tree/main/skills/openqodex)** - Pre-push code review: scanners plus a separate reviewer
 - **[funboy322/avoid-ai-design](https://github.com/funboy322/avoid-ai-design)** - Audits AI-generated frontend for 90 design tells, with a scanner
 - **[AThevon/genjutsu](https://github.com/AThevon/genjutsu)** - Motion, design systems and whole websites for Web, Android, SwiftUI
+- **[DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)** - Simplify code by stripping unnecessary complexity
 
 </details>
 
