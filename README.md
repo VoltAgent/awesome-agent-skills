@@ -1876,6 +1876,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[57blocks/ai-security-audit](https://github.com/57blocks/ai-security-audit)** - Secure-coding rules, diff checks and P0–P3 security audits
 - **[testland/qa](https://github.com/testland/qa)** - QA skills for test automation, API, load and security testing
 - **[khasky/awesome-agent-skills](https://github.com/khasky/awesome-agent-skills)** - 50 skills for code review, audits, testing, debugging and git
+- **[suzhe-ai/suzhe-ui](https://github.com/suzhe-ai/suzhe-ui/tree/main/skills/suzhe-ui)** - Minimalist web UI design skill with two layout registers
 
 </details>
 
