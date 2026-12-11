@@ -1844,6 +1844,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[BingoWon/apple-dev-docs](https://github.com/BingoWon/apple-rag-mcp/tree/main/skills/apple-dev-docs)** - Search Apple developer docs and WWDC transcripts via MCP/CLI
 - **[Innei/ryugi](https://github.com/Innei/ryugi)** - Interactive artboards, design docs and reviews for coding agents
 - **[e2e-inc/e2e](https://github.com/e2e-inc/e2e/tree/main/skills/e2e)** - Write, run and debug end-to-end tests for web and mobile
+- **[m8500321/claude-desktop-cn-toolkit](https://github.com/m8500321/claude-desktop-cn-toolkit)** - Read-only diagnostic toolkit & Skill for troubleshooting Claude Desktop 3P Gateway policies, official digital signatures, and account recovery checklists
 - **[abdiraimov-otabek/dashboard-design-skill](https://github.com/abdiraimov-otabek/dashboard-design-skill)** - Clean, honest dashboard UI for web and SwiftUI
 - **[CHSZLab/aae](https://github.com/CHSZLab/AgenticAlgorithmEngineering)** - Hypothesis-driven performance optimization with verified patches and PDF reports
 - **[HKTITAN/skills](https://github.com/HKTITAN/skills)** - UI craft, design tokens, SVG, sound and launch film skills
