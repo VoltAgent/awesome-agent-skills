@@ -1872,6 +1872,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[LumioGames/LGUI](https://github.com/LumioGames/LGUI)** - Build and preview game interfaces across engines with LGUI
 - **[akseolabs-seo/cinematic-ui](https://github.com/akseolabs-seo/cinematic-ui)** - Direct websites like films: director, shot list, screened frames
 - **[trustabl/trustabl-scan](https://github.com/trustabl/agent-reliability-analyzer/tree/main/skills/trustabl-scan)** - Scan AI agent code for reliability and safety gaps
+- **[57blocks/ai-security-audit](https://github.com/57blocks/ai-security-audit)** - Secure-coding rules, diff checks and P0–P3 security audits
 
 </details>
 
