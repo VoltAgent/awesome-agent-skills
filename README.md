@@ -1887,6 +1887,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[TestSprite/testsprite-verify](https://github.com/TestSprite/testsprite-cli/blob/main/skills/testsprite-verify.skill.md)** - Runs TestSprite end-to-end tests after each feature lands
 - **[lusor-ai/skills](https://github.com/lusor-ai/lusor/tree/main/skills)** - Phone app skills for agents on real iPhone and Android
 - **[mintdotgg/mint-threejs-skills](https://github.com/mintdotgg/mint-threejs-skills)** - Build Three.js apps and games with Mint MCP 3D assets
+- **[sendbird/sendbird-client-plugin](https://github.com/sendbird/sendbird-client-plugin)** - Sendbird Chat, UIKit and Calls for iOS, Android and React
 
 </details>
 
