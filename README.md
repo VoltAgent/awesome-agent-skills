@@ -1852,6 +1852,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[off-grid-ai/skills](https://github.com/off-grid-ai/skills)** - 49 skills for testing, design review, refactoring and deploys
 - **[hyper-elements/hyper-elements](https://github.com/hyper-elements/hyper-elements/tree/main/skills/hyper-elements)** - Write emails, pages, PDFs and images as React components
 - **[hyper-elements/email-testing](https://github.com/hyper-elements/hyper-elements/tree/main/skills/email-testing)** - Preview and check any HTML email in Outlook and Gmail
+- **[educlopez/ui-craft](https://github.com/educlopez/ui-craft)** - Design judgment for AI agents: detects generic UI, scores screens
 - **[rootsiemen/loophole-security-scan](https://github.com/rootsiemen/loophole/tree/main/skills/loophole-security-scan)** - Run Loophole SAST scans, triage findings, fix and verify
 - **[redhat-et/ripwire](https://github.com/redhat-et/ripwire/tree/main/skills)** - Ranked call-graph map, blast radius and quality-delta checks for agents
 - **[mvanhorn/printing-press](https://github.com/mvanhorn/cli-printing-press/tree/main/skills/printing-press)** - Generates agent-first Go CLIs and MCP servers for any API
