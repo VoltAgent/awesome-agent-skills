@@ -370,6 +370,19 @@ Production-grade Agent Skills for every major test automation framework, maintai
 </details>
 
 <details>
+<summary><h3 style="display:inline">Skills by PostgresAI</h3></summary>
+
+- **[postgres-ai/postgres-migrations](https://github.com/postgres-ai/postgresai/tree/main/skills/postgres-migrations)** - Zero-downtime PostgreSQL 17-19 schema migrations, lock-safe DDL, batched backfills, and major upgrades
+- **[postgres-ai/postgres-query-tuning](https://github.com/postgres-ai/postgresai/tree/main/skills/postgres-query-tuning)** - Diagnose and optimize slow PostgreSQL queries using EXPLAIN (ANALYZE, BUFFERS), indexes, and pg_stat_statements
+- **[postgres-ai/postgres-schema-design](https://github.com/postgres-ai/postgresai/tree/main/skills/postgres-schema-design)** - Design OLTP and analytical PostgreSQL schemas (keys, types, partitioning, JSONB, RLS)
+- **[postgres-ai/postgres-operations](https://github.com/postgres-ai/postgresai/tree/main/skills/postgres-operations)** - Production PostgreSQL operations: VACUUM/autovacuum, bloat, wraparound, locks, WAL, replication, and PITR
+- **[postgres-ai/postgres-testing](https://github.com/postgres-ai/postgresai/tree/main/skills/postgres-testing)** - Verify PostgreSQL migrations, DDL lock modes, and query plans before production deployment
+- **[postgres-ai/postgres-hacking](https://github.com/postgres-ai/postgresai/tree/main/skills/postgres-hacking)** - PostgreSQL C core internals, catalog/lock-mode verification, and patch development
+- **[postgres-ai/postgresai](https://github.com/postgres-ai/postgresai/tree/main/skills/postgresai)** - PostgresAI Monitoring v4, DuckDB SQL telemetry, and automated database checkups
+
+</details>
+
+<details>
 <summary><h3 style="display:inline">Skills by Remotion</h3></summary>
 
 - **[remotion-dev/remotion](https://officialskills.sh/remotion-dev/skills/remotion)** - Programmatic video creation with React
@@ -1584,6 +1597,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[backtrue/thinkwithblack-skill](https://github.com/backtrue/thinkwithblack-skill)** - 365 bilingual marketing workflows for ads, pricing, and customer retention.
 - **[ColinGPT9/clips-kitty](https://github.com/ColinGPT9/clips-studio/tree/main/skills/clips-kitty)** - Turn long videos into captioned vertical clips locally
 - **[gomarble-ai/marketing-agent](https://github.com/gomarble-ai/marketing-agent)** - Analyze and manage Meta and Google Ads via GoMarble MCP
+- **[bmz404/ReelCue](https://github.com/bmz404/ReelCue)** - Scores videos with reference-guided original music and timed sound effects.
 
 </details>
 
@@ -1667,6 +1681,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[selfishprimate/seekter](https://github.com/selfishprimate/seekter)** - Daily job search, rule-based filtering and form filling in Chrome
 - **[kcy4334-lgtm/translate-book-arxiv](https://github.com/kcy4334-lgtm/translate-book-arxiv)** - Translate arXiv papers into print-ready editions from their LaTeX source
 - **[helloo1568/slidemuse](https://github.com/helloo1568/slidemuse)** - Turn PDFs and papers into styled slides
+- **[Heyvhuang/coordinator](https://github.com/Heyvhuang/copybook-skills/tree/main/standalone/coordinator)** - Run several Claude or Codex agents as one delivery team
 
 </details>
 
@@ -1837,6 +1852,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[hyper-elements/hyper-elements](https://github.com/hyper-elements/hyper-elements/tree/main/skills/hyper-elements)** - Write emails, pages, PDFs and images as React components
 - **[hyper-elements/email-testing](https://github.com/hyper-elements/hyper-elements/tree/main/skills/email-testing)** - Preview and check any HTML email in Outlook and Gmail
 - **[funboy322/avoid-ai-design](https://github.com/funboy322/avoid-ai-design)** - Audits AI-generated frontend for 90 design tells, with a scanner
+- **[AThevon/genjutsu](https://github.com/AThevon/genjutsu)** - Motion, design systems and whole websites for Web, Android, SwiftUI
 
 </details>
 
@@ -1882,6 +1898,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[qingsongcui/contextcore](https://github.com/qingsongcui/ContextCore)** - Cross-agent session relay and source-cited memory across coding assistants
 - **[hussi9/skill-router](https://github.com/hussi9/skill-router)** - Routes each Claude Code prompt to the right installed skill
 - **[Protocol-zero-0/compound-memory](https://github.com/Protocol-zero-0/compound-memory/tree/main/skills/compound-memory)** - Cross-session, cross-machine long-term memory for Claude Code and Codex
+- **[cocoindex-io/ccc](https://github.com/cocoindex-io/cocoindex-code/tree/main/skills/ccc)** - AST-based semantic code search and incremental indexing for coding agents
 
 </details>
 
@@ -1969,6 +1986,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[obendidi/trackflow](https://github.com/obendidi/trackflow/tree/main/skills/trackflow)** - Local Apache-2.0 ONNX video object tracking, search, and Parquet export
 - **[mims-harvard/ToolUniverse](https://github.com/mims-harvard/ToolUniverse/tree/main/skills)** - Biomedical research skills for drug discovery, oncology and rare disease
 - **[alexgaoth/find-reverse-engineered](https://github.com/alexgaoth/awesome-reverse-engineered/tree/main/plugin/skills/find-reverse-engineered)** - Find open-source reverse-engineered tools for closed apps and devices
+- **[wedsamuel1230/embedded-engineering-skills](https://github.com/wedsamuel1230/embedded-engineering-skills)** - 27 embedded engineering skills covering bring-up, power rails, EMC, OTA and production test
 
 </details>
 
@@ -1983,6 +2001,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[czlonkowski/n8n-validation-expert](https://github.com/czlonkowski/n8n-skills/tree/main/skills/n8n-validation-expert)** - Fix n8n validation errors with error catalog
 - **[czlonkowski/n8n-workflow-patterns](https://github.com/czlonkowski/n8n-skills/tree/main/skills/n8n-workflow-patterns)** - Workflow patterns for webhook, HTTP, database, and AI tasks
 - **[danoszz/penthera](https://github.com/danoszz/penthera/tree/main/skills/penthera)** - Offline rule-based security checks for repos, dependencies and agent configs
+- **[samvallad33/vestige-guardrails](https://github.com/samvallad33/vestige/tree/main/skills/vestige-guardrails)** - Blocks destructive shell commands and stores cross-session codebase memory.
 
 </details>
 
