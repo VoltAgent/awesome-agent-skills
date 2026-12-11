@@ -1686,6 +1686,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[Heyvhuang/coordinator](https://github.com/Heyvhuang/copybook-skills/tree/main/standalone/coordinator)** - Run several Claude or Codex agents as one delivery team
 - **[Krocean/PPHTML-BD](https://github.com/Krocean/PPHTML-BD)** - Run interactive HTML pages inside PowerPoint slide shows
 - **[eph5xx/tweakidea](https://github.com/eph5xx/tweakidea)** - Evaluate startup ideas across 14 dimensions with cited research
+- **[taskade/mcp](https://github.com/taskade/mcp)** - Run Taskade projects, agents and automations from your agent
 
 </details>
 
