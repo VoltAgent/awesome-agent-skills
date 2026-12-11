@@ -2061,11 +2061,14 @@ Recommended tools:
 
 - [Synk Skill Security Scanner](https://github.com/snyk/agent-scan)
 - [Agent Trust Hub](https://ai.gendigital.com/agent-trust-hub)
+- [SkillSignal Security & Permission Linter](https://skill-signal.org/tools/scanner) - Scan skills and agent rules for risky permissions
 
 Agent skills can include prompt injections, tool poisoning, hidden malware payloads, or unsafe data handling patterns. Always review the code and use skills at your own discretion.
 
 
 ## Skills Paths for Other AI Coding Assistants
+
+- [SkillSignal Cross-Agent Converter](https://skill-signal.org/tools/converter) - Convert skills and rules between coding assistants
 
 | Tool | Project Path | Global Path | Official Docs |
 |------|-------------|-------------|---------------|
