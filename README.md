@@ -1867,6 +1867,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[Nimbleway/web-router](https://github.com/Nimbleway/webrouter/tree/main/skills/web-router)** - Search, read and research the web; search works keyless
 - **[ai-driven-dev/framework](https://github.com/ai-driven-dev/framework)** - AI-Driven Development framework: from idea to draft pull request
 - **[Makson179/bello](https://github.com/Makson179/Bello/tree/main/plugins/bello)** - Delegate coding to Bello with supervisor, reviewer and adversary roles
+- **[flaviomartil/herdr-jev](https://github.com/flaviomartil/herdr-jev/tree/main/skills/herdr-jev)** - Multi-model triage and triad orchestration for coding agents
 
 </details>
 
