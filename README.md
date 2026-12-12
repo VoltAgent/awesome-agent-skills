@@ -1196,6 +1196,7 @@ Official skills from the Flutter team covering layouts, state, navigation, nativ
 - **[deanpeters/product-strategy-session](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/product-strategy-session)** - Full strategy session: positioning → framing → exploration → roadmap (2-4 weeks)
 - **[deanpeters/roadmap-planning](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/roadmap-planning)** - Strategic roadmap process: inputs → epics → prioritize → sequence → communicate (1-2 weeks)
 - **[deanpeters/skill-authoring-workflow](https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/skill-authoring-workflow)** - Meta workflow for authoring skills: choose path → validate → update docs → package
+- **[ops-agent-skills](https://github.com/ericknas85/ops-agent-skills)** - Open-source Agent Skills pack (6 skills, EN & PT-BR) for business operations, process mapping (Mermaid), Make.com scenario architecture, SOPs, automation ROI, LGPD/GDPR privacy audits, and anti-AI B2B copywriting.
 
 </details>
 
