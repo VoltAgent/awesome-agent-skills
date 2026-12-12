@@ -1898,6 +1898,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[lusor-ai/skills](https://github.com/lusor-ai/lusor/tree/main/skills)** - Phone app skills for agents on real iPhone and Android
 - **[mintdotgg/mint-threejs-skills](https://github.com/mintdotgg/mint-threejs-skills)** - Build Three.js apps and games with Mint MCP 3D assets
 - **[sendbird/sendbird-client-plugin](https://github.com/sendbird/sendbird-client-plugin)** - Sendbird Chat, UIKit and Calls for iOS, Android and React
+- **[FlicLabs/domainsense](https://github.com/FlicLabs/domainsense-mcp/tree/main/skills/domainsense)** - Live RDAP/DNS domain lookups, 1,435+ TLD Atlas, domain acquisition
 
 </details>
 
