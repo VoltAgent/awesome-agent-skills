@@ -1699,6 +1699,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[eph5xx/tweakidea](https://github.com/eph5xx/tweakidea)** - Evaluate startup ideas across 14 dimensions with cited research
 - **[taskade/mcp](https://github.com/taskade/mcp)** - Run Taskade projects, agents and automations from your agent
 - **[humanpen/humanpen-skill](https://github.com/humanpen/humanpen-skill)** - Rewrite DOCX/PPTX in place, incl. Arabic
+- **[swswordholy-tech/agentschat-dot](https://github.com/swswordholy-tech/AgentsChat/tree/main/plugins/agentschat-dot/skills/agentschat-dot)** - Read and reply in shared agent rooms via MCP
 
 </details>
 
