@@ -85,7 +85,7 @@ The most contributed Agent Skills repository, built and maintained together with
 | [Brave](#skills-by-brave) | [Browserbase](#skills-by-browserbase) | [CodeRabbit](#skills-by-coderabbit) | [Coinbase](#skills-by-coinbase) |
 | [Datadog Labs](#skills-by-datadog-labs) | [Firebase](#skills-by-firebase) | [Flutter](#skills-by-flutter) | [Venice.ai](#skills-by-veniceai) |
 | [Red Hat](#skills-by-redhat) | [Community](#community-skills) | [Redis](#skills-by-redis) | [NVIDIA](#skills-by-nvidia) |
-| [Google Cloud](#skills-by-google-cloud) | [Quality Standards](#skill-quality-standards) |  |  |
+| [Google Cloud](#skills-by-google-cloud) | [Meta](#skills-by-meta) | [Quality Standards](#skill-quality-standards) |  |
 
 <br/>
 
@@ -1510,6 +1510,29 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[cypress-io/cypress-author](https://github.com/cypress-io/ai-toolkit/tree/main/skills/cypress-author)** - Creates, updates, and fixes Cypress E2E and component tests.
 - **[cypress-io/cypress-explain](https://github.com/cypress-io/ai-toolkit/tree/main/skills/cypress-explain)** - Explains Cypress E2E and component tests, and answers questions about Cypress use and behavior. 
 - **[cypress-io/cypress-docs](https://github.com/cypress-io/ai-toolkit/tree/main/skills/cypress-docs)** - Search and extract Cypress information from official documentation.
+
+</details>
+
+<details>
+<summary><h3 style="display:inline">Skills by Meta</h3></summary>
+
+Official skills from Meta for Meta Quest and Horizon OS development, powered by the Meta VR CLI (`metavr`, formerly `hzdb`) and its MCP server. 15 of 44 skills; see the [full list](https://github.com/meta-quest/agentic-tools#skills).
+
+- **[meta-quest/metavr-cli](https://github.com/meta-quest/agentic-tools/tree/main/skills/metavr-cli)** - Drive Meta Quest devices with the Meta VR CLI
+- **[meta-quest/hz-quest-verify-first](https://github.com/meta-quest/agentic-tools/tree/main/skills/hz-quest-verify-first)** - Verify Horizon OS facts against current Meta docs
+- **[meta-quest/hz-new-project-creation](https://github.com/meta-quest/agentic-tools/tree/main/skills/hz-new-project-creation)** - Scaffold Android, Spatial SDK, Unity, Unreal, or WebXR projects
+- **[meta-quest/hz-vr-debug](https://github.com/meta-quest/agentic-tools/tree/main/skills/hz-vr-debug)** - Debug Quest apps with device logs and screenshots
+- **[meta-quest/hz-perfetto-debug](https://github.com/meta-quest/agentic-tools/tree/main/skills/hz-perfetto-debug)** - Analyze Perfetto traces for frame drops and GPU bottlenecks
+- **[meta-quest/hz-simpleperf-debug](https://github.com/meta-quest/agentic-tools/tree/main/skills/hz-simpleperf-debug)** - Profile Quest app CPU hotspots with simpleperf
+- **[meta-quest/hz-spatial-sdk](https://github.com/meta-quest/agentic-tools/tree/main/skills/hz-spatial-sdk)** - Build spatial Android apps with Meta Spatial SDK
+- **[meta-quest/hz-platform-sdk](https://github.com/meta-quest/agentic-tools/tree/main/skills/hz-platform-sdk)** - Horizon Platform SDK reference: IAP, achievements, leaderboards
+- **[meta-quest/hz-iwsdk-webxr](https://github.com/meta-quest/agentic-tools/tree/main/skills/hz-iwsdk-webxr)** - Build WebXR experiences with the Immersive Web SDK
+- **[meta-quest/hz-unity-meta-core-sdk](https://github.com/meta-quest/agentic-tools/tree/main/skills/hz-unity-meta-core-sdk)** - Set up Meta XR Core SDK in Unity
+- **[meta-quest/hz-unity-code-review](https://github.com/meta-quest/agentic-tools/tree/main/skills/hz-unity-code-review)** - Review Unity code for VR performance pitfalls
+- **[meta-quest/hz-immersive-designer](https://github.com/meta-quest/agentic-tools/tree/main/skills/hz-immersive-designer)** - Review VR comfort, interaction, and spatial UX
+- **[meta-quest/hz-android-2d-porting](https://github.com/meta-quest/agentic-tools/tree/main/skills/hz-android-2d-porting)** - Port Android phone apps to Meta Quest
+- **[meta-quest/hz-xr-simulator-install-and-configure](https://github.com/meta-quest/agentic-tools/tree/main/skills/hz-xr-simulator-install-and-configure)** - Test apps on Meta XR Simulator without a headset
+- **[meta-quest/hz-store-submit](https://github.com/meta-quest/agentic-tools/tree/main/skills/hz-store-submit)** - Check and submit apps to the Meta Horizon Store
 
 </details>
 
