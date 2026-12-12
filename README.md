@@ -2040,6 +2040,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[nospicyplease/amazon-ppc-advanced-skills](https://github.com/nospicyplease/amazon-ppc-advanced-skills)** - Amazon Ads PPC diagnosis, growth planning and search-term harvesting
 - **[Hithink-Tech-Org/ThsFund-Skill](https://github.com/Hithink-Tech-Org/ThsFund-Skill)** - Query portfolios and trade Chinese mutual funds through iFund
 - **[watchingyourback1/ai-video-pricing](https://github.com/watchingyourback1/ai-video-pricing-index/tree/main/skills/ai-video-pricing)** - Live AI video pricing, retry clip costs, and MCP
+- **[nemanli/ux-metrics-skills](https://github.com/nemanli/ux-metrics-skills)** - Pick, instrument and defend UX metrics for product features
 
 </details>
 
