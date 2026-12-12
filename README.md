@@ -2040,6 +2040,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[nospicyplease/amazon-ppc-advanced-skills](https://github.com/nospicyplease/amazon-ppc-advanced-skills)** - Amazon Ads PPC diagnosis, growth planning and search-term harvesting
 - **[Hithink-Tech-Org/ThsFund-Skill](https://github.com/Hithink-Tech-Org/ThsFund-Skill)** - Query portfolios and trade Chinese mutual funds through iFund
 - **[watchingyourback1/ai-video-pricing](https://github.com/watchingyourback1/ai-video-pricing-index/tree/main/skills/ai-video-pricing)** - Live AI video pricing, retry clip costs, and MCP
+- **[871922384/jikeyan-agent-skills](https://github.com/871922384/jikeyan-agent-skills)** - 17 cross-platform clinical research and shift-work agent skills covering biostatistics selection, sample size, meta-analysis, network meta-analysis, competing risks, diagnostic ROC, survival analysis, Table 1/2, GRADE, CONSORT/STROBE/PRISMA checklists, OA journal discovery, and 2027 shift `.ics` calendars
 
 </details>
 
