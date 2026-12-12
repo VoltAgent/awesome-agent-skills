@@ -1070,6 +1070,16 @@ Official wallet, payments, and trading skills from the Coinbase team. Covers USD
 
 </details>
 
+<details>
+<summary><h3 style="display:inline">Skills by Chainstack</h3></summary>
+
+Official skills from the Chainstack team for Web3 infrastructure and onchain trading.
+
+- **[chainstacklabs/chainstack](https://github.com/chainstacklabs/mcp-server/tree/main/skills/chainstack)** - Deploy and manage blockchain nodes across 70+ protocols via MCP
+- **[chainstacklabs/polyclaw](https://github.com/chainstacklabs/polyclaw)** - Browse, trade and hedge Polymarket prediction markets from chat
+
+</details>
+
 
 <details>
 <summary><h3 style="display:inline">Skills by Datadog Labs</h3></summary>
