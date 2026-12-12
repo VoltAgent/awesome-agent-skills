@@ -1611,6 +1611,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[akseolabs-seo/seo-coach](https://github.com/akseolabs-seo/seo-coach)** - Beginner SEO coaching on your own site, step by step
 - **[Melvynx/video-agent-skills](https://github.com/Melvynx/video-agent-skills)** - Script, edit and publish short-form and YouTube videos
 - **[ScrapeAtlas/social-media-agent-skills](https://github.com/ScrapeAtlas/social-media-agent-skills)** - Social media research skills: outlier posts, comment mining, ads, influencers
+- **[A7s-AI/a7s-analytics](https://github.com/A7s-AI/a7s/tree/main/skills/a7s-analytics)** - Inventory web analytics and plan verified two-stage migrations
 
 </details>
 
