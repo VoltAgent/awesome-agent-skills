@@ -1704,6 +1704,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[humanpen/humanpen-skill](https://github.com/humanpen/humanpen-skill)** - Rewrite DOCX/PPTX in place, incl. Arabic
 - **[emrekgn/tailored-resume](https://github.com/emrekgn/tailored-resume-skill)** - Tailor resumes to job listings while preserving verified experience
 - **[jordan-gibbs/prosode](https://github.com/jordan-gibbs/prosode/blob/main/skills/prosode/SKILL.md)** - Train local writing-style adapters and draft text through MCP
+- **[JasperLin2333/yuanxing](https://github.com/JasperLin2333/yuanxing)** - Interactive AI prototyping workbench with flow canvas and PRD
 
 </details>
 
