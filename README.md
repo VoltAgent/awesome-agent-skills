@@ -1708,6 +1708,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[JasperLin2333/yuanxing](https://github.com/JasperLin2333/yuanxing)** - Interactive AI prototyping workbench with flow canvas and PRD
 - **[AlphaMao1/AlphaMao_Skills](https://github.com/AlphaMao1/AlphaMao_Skills)** - Agent workflows for creator research, course planning, and prototyping
 
+- **[meharshit/technical-writing-pro-max](https://github.com/meharshit/technical-writing-pro-max-skill)** - Technical writing skills pack for docs agents
 </details>
 
 <details>
