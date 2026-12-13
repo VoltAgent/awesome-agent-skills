@@ -1904,6 +1904,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[caru-ini/stack-diagram](https://github.com/caru-ini/stack-diagram)** - Architecture diagrams of your stack with official logos
 - **[LeoStehlik/no-slop-ui](https://github.com/LeoStehlik/no-slop-ui)** - Reviews AI-generated interfaces for layout problems and missing states
 - **[signerlabs/shipswift-skills](https://github.com/signerlabs/shipswift-skills)** - SwiftUI components, animations, Metal shaders, charts and iOS backends
+- **[mikaozhao-dot/hardfence](https://github.com/mikaozhao-dot/hardfence)** - Add local guardrails for agent tools and file changes
 
 </details>
 
