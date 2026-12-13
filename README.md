@@ -2049,6 +2049,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[watchingyourback1/ai-video-pricing](https://github.com/watchingyourback1/ai-video-pricing-index/tree/main/skills/ai-video-pricing)** - Live AI video pricing, retry clip costs, and MCP
 - **[komako-workshop/digital-oracle](https://github.com/komako-workshop/digital-oracle)** - Compares Polymarket and Kalshi odds with macroeconomic indicators
 - **[initMAX/zabbix-ai-skills](https://github.com/initMAX/zabbix-ai-skills)** - 46 skills for operating Zabbix through the Zabbix MCP Server
+- **[midasmatterhorn/artcraft-skills](https://github.com/midasmatterhorn/artcraft-skills)** - 20 agent skills for the ArtCraft creative apps
 
 </details>
 
