@@ -1909,6 +1909,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[mikaozhao-dot/hardfence](https://github.com/mikaozhao-dot/hardfence)** - Add local guardrails for agent tools and file changes
 - **[TranNhatPhi/ptechstack](https://github.com/TranNhatPhi/ptechstack)** - Compile agent skills and load workflow context on demand
 - **[romene-dev/echo](https://github.com/romene-dev/echo)** - Great engineers' and designers' principles review your code and designs
+- **[441777523/setup-gemini-hub](https://github.com/441777523/gemini-local-master-hub/tree/main/skills/setup-gemini-hub)** - Interactive setup and agent scanner for Gemini Local Master Hub
 
 </details>
 
