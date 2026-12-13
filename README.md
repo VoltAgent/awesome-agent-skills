@@ -1612,6 +1612,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[Melvynx/video-agent-skills](https://github.com/Melvynx/video-agent-skills)** - Script, edit and publish short-form and YouTube videos
 - **[ScrapeAtlas/social-media-agent-skills](https://github.com/ScrapeAtlas/social-media-agent-skills)** - Social media research skills: outlier posts, comment mining, ads, influencers
 - **[A7s-AI/a7s-analytics](https://github.com/A7s-AI/a7s/tree/main/skills/a7s-analytics)** - Inventory web analytics and plan verified two-stage migrations
+- **[PopostAI/popost](https://github.com/PopostAI/popost/tree/main/skills/popost)** - Remake viral social videos and carousels with editable projects
 
 </details>
 
