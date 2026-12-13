@@ -1961,6 +1961,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[Memories-ai-labs/Luci-skills](https://github.com/Memories-ai-labs/Luci-skills)** - Search local screen history and meeting notes with LUCI
 - **[muqsitnawaz/mq](https://github.com/muqsitnawaz/mq/tree/main/skills/mq)** - Query document structure, then read only the sections you need
 - **[NB-Corp/gpt-with-taste](https://github.com/NB-Corp/gpt-with-taste/tree/master/skills/gpt-with-taste)** - Plain-language coding rules and judgment calibration for GPT-6.2
+- **[avalonreset/cto-legends](https://github.com/avalonreset/cto-legends/blob/main/cto_legends/SKILL.md)** - Single-skill CLI router loading isolated agent modules on demand
 
 </details>
 
