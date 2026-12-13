@@ -1705,6 +1705,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[emrekgn/tailored-resume](https://github.com/emrekgn/tailored-resume-skill)** - Tailor resumes to job listings while preserving verified experience
 - **[jordan-gibbs/prosode](https://github.com/jordan-gibbs/prosode/blob/main/skills/prosode/SKILL.md)** - Train local writing-style adapters and draft text through MCP
 - **[JasperLin2333/yuanxing](https://github.com/JasperLin2333/yuanxing)** - Interactive AI prototyping workbench with flow canvas and PRD
+- **[AlphaMao1/AlphaMao_Skills](https://github.com/AlphaMao1/AlphaMao_Skills)** - Agent workflows for creator research, course planning, and prototyping
 
 </details>
 
@@ -2061,6 +2062,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[pihu26112005/ghibli-stickman-story](https://github.com/pihu26112005/claude-editing-skills/tree/main/skills/168-ai-ghibli-stickman-story)** - Painted stick-figure story reels from one idea
 - **[pihu26112005/one-take-ink-story](https://github.com/pihu26112005/claude-editing-skills/tree/main/skills/169-ai-one-take-ink-story)** - Ink-wash story reels in one continuous camera move
 - **[JunLin615/optical-design](https://github.com/JunLin615/os-optics-kit/tree/main/skills/optical-design)** - Optical design, ray tracing, and 3D physical optics simulation
+- **[AlphaMao1/AlphaMao-technology-mapping](https://github.com/AlphaMao1/AlphaMao-technology-mapping)** - Map technology lineages and commercialization with sources and diagrams
 
 </details>
 
