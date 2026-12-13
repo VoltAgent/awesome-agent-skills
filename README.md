@@ -1699,7 +1699,8 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[eph5xx/tweakidea](https://github.com/eph5xx/tweakidea)** - Evaluate startup ideas across 14 dimensions with cited research
 - **[taskade/mcp](https://github.com/taskade/mcp)** - Run Taskade projects, agents and automations from your agent
 - **[humanpen/humanpen-skill](https://github.com/humanpen/humanpen-skill)** - Rewrite DOCX/PPTX in place, incl. Arabic
-- **[jordan-gibbs/prosode](https://github.com/jordan-gibbs/prosode/blob/main/skills/prosode/SKILL.md)** - Train private writing-voice LoRAs and draft over MCP
+- **[emrekgn/tailored-resume](https://github.com/emrekgn/tailored-resume-skill)** - Tailor resumes to job listings while preserving verified experience
+- **[jordan-gibbs/prosode](https://github.com/jordan-gibbs/prosode/blob/main/skills/prosode/SKILL.md)** - Train local writing-style adapters and draft text through MCP
 
 </details>
 
@@ -1899,6 +1900,8 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[lusor-ai/skills](https://github.com/lusor-ai/lusor/tree/main/skills)** - Phone app skills for agents on real iPhone and Android
 - **[mintdotgg/mint-threejs-skills](https://github.com/mintdotgg/mint-threejs-skills)** - Build Three.js apps and games with Mint MCP 3D assets
 - **[sendbird/sendbird-client-plugin](https://github.com/sendbird/sendbird-client-plugin)** - Sendbird Chat, UIKit and Calls for iOS, Android and React
+- **[caru-ini/stack-diagram](https://github.com/caru-ini/stack-diagram)** - Architecture diagrams of your stack with official logos
+- **[LeoStehlik/no-slop-ui](https://github.com/LeoStehlik/no-slop-ui)** - Reviews AI-generated interfaces for layout problems and missing states
 
 </details>
 
@@ -2041,6 +2044,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[nospicyplease/amazon-ppc-advanced-skills](https://github.com/nospicyplease/amazon-ppc-advanced-skills)** - Amazon Ads PPC diagnosis, growth planning and search-term harvesting
 - **[Hithink-Tech-Org/ThsFund-Skill](https://github.com/Hithink-Tech-Org/ThsFund-Skill)** - Query portfolios and trade Chinese mutual funds through iFund
 - **[watchingyourback1/ai-video-pricing](https://github.com/watchingyourback1/ai-video-pricing-index/tree/main/skills/ai-video-pricing)** - Live AI video pricing, retry clip costs, and MCP
+- **[komako-workshop/digital-oracle](https://github.com/komako-workshop/digital-oracle)** - Compares Polymarket and Kalshi odds with macroeconomic indicators
 
 </details>
 
