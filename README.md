@@ -1959,6 +1959,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[cocoindex-io/ccc](https://github.com/cocoindex-io/cocoindex-code/tree/main/skills/ccc)** - AST-based semantic code search and incremental indexing for coding agents
 - **[Memories-ai-labs/Luci-skills](https://github.com/Memories-ai-labs/Luci-skills)** - Search local screen history and meeting notes with LUCI
 - **[muqsitnawaz/mq](https://github.com/muqsitnawaz/mq/tree/main/skills/mq)** - Query document structure, then read only the sections you need
+- **[NB-Corp/gpt-with-taste](https://github.com/NB-Corp/gpt-with-taste/tree/master/skills/gpt-with-taste)** - Plain-language coding rules and judgment calibration for GPT-6.2
 
 </details>
 
