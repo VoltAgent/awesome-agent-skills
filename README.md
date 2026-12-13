@@ -1899,6 +1899,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[mintdotgg/mint-threejs-skills](https://github.com/mintdotgg/mint-threejs-skills)** - Build Three.js apps and games with Mint MCP 3D assets
 - **[sendbird/sendbird-client-plugin](https://github.com/sendbird/sendbird-client-plugin)** - Sendbird Chat, UIKit and Calls for iOS, Android and React
 - **[caru-ini/stack-diagram](https://github.com/caru-ini/stack-diagram)** - Architecture diagrams of your stack with official logos
+- **[LeoStehlik/no-slop-ui](https://github.com/LeoStehlik/no-slop-ui)** - Reviews AI-generated interfaces for layout problems and missing states
 
 </details>
 
