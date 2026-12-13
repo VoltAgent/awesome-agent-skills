@@ -2057,6 +2057,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[midasmatterhorn/artcraft-skills](https://github.com/midasmatterhorn/artcraft-skills)** - 20 agent skills for the ArtCraft creative apps
 - **[pihu26112005/ghibli-stickman-story](https://github.com/pihu26112005/claude-editing-skills/tree/main/skills/168-ai-ghibli-stickman-story)** - Painted stick-figure story reels from one idea
 - **[pihu26112005/one-take-ink-story](https://github.com/pihu26112005/claude-editing-skills/tree/main/skills/169-ai-one-take-ink-story)** - Ink-wash story reels in one continuous camera move
+- **[JunLin615/optical-design](https://github.com/JunLin615/os-optics-kit/tree/main/skills/optical-design)** - Optical design, ray tracing, and 3D physical optics simulation
 
 </details>
 
