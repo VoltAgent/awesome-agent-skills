@@ -1707,6 +1707,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[jordan-gibbs/prosode](https://github.com/jordan-gibbs/prosode/blob/main/skills/prosode/SKILL.md)** - Train local writing-style adapters and draft text through MCP
 - **[JasperLin2333/yuanxing](https://github.com/JasperLin2333/yuanxing)** - Interactive AI prototyping workbench with flow canvas and PRD
 - **[AlphaMao1/AlphaMao_Skills](https://github.com/AlphaMao1/AlphaMao_Skills)** - Agent workflows for creator research, course planning, and prototyping
+- **[ralihachev/notion-template-builder](https://github.com/ralihachev/grizzly-skills/tree/main/skills/notion-template-builder)** - Design linked Notion databases and dashboards from a project brief
 
 </details>
 
