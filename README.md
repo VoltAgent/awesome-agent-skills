@@ -1965,6 +1965,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[muqsitnawaz/mq](https://github.com/muqsitnawaz/mq/tree/main/skills/mq)** - Query document structure, then read only the sections you need
 - **[NB-Corp/gpt-with-taste](https://github.com/NB-Corp/gpt-with-taste/tree/master/skills/gpt-with-taste)** - Plain-language coding rules and judgment calibration for GPT-6.2
 - **[avalonreset/cto-legends](https://github.com/avalonreset/cto-legends/blob/main/cto_legends/SKILL.md)** - Single-skill CLI router loading isolated agent modules on demand
+- **[rawmemory/raw-memory](https://github.com/rawmemory/raw-memory-plugins/tree/main/skills/raw-memory)** - Local-first personal memory and evidence recall across coding assistants
 
 </details>
 
