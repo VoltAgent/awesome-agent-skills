@@ -30,15 +30,6 @@
 
 </div>
 
-<p align="center">
-  <a href="https://www.star-history.com/voltagent/awesome-agent-skills">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/badge?repo=VoltAgent/awesome-agent-skills&type=rank&theme=dark" />
-      <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/badge?repo=VoltAgent/awesome-agent-skills&type=rank" />
-      <img alt="Star History Rank" src="https://api.star-history.com/badge?repo=VoltAgent/awesome-agent-skills&type=rank" />
-    </picture>
-  </a>
-</p>
 
 # Awesome Agent Skills
 
