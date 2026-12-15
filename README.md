@@ -1883,6 +1883,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[Makson179/bello](https://github.com/Makson179/Bello/tree/main/plugins/bello)** - Delegate coding to Bello with supervisor, reviewer and adversary roles
 - **[flaviomartil/herdr-jev](https://github.com/flaviomartil/herdr-jev/tree/main/skills/herdr-jev)** - Multi-model triage and triad orchestration for coding agents
 - **[LumioGames/LGUI](https://github.com/LumioGames/LGUI)** - Build and preview game interfaces across engines with LGUI
+- **[LumioGames/vibe-game-publishing](https://github.com/LumioGames/vibe-game-publishing)** - Plan indie game launches across 20 global platforms.
 - **[akseolabs-seo/cinematic-ui](https://github.com/akseolabs-seo/cinematic-ui)** - Direct websites like films: director, shot list, screened frames
 - **[trustabl/trustabl-scan](https://github.com/trustabl/agent-reliability-analyzer/tree/main/skills/trustabl-scan)** - Scan AI agent code for reliability and safety gaps
 - **[57blocks/ai-security-audit](https://github.com/57blocks/ai-security-audit)** - Secure-coding rules, diff checks and P0–P3 security audits
