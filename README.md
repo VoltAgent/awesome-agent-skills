@@ -367,6 +367,8 @@ Production-grade Agent Skills for every major test automation framework, maintai
 - **[clickhouse/clickhouse-architecture-advisor](https://officialskills.sh/clickhouse/skills/clickhouse-architecture-advisor)** - Design ClickHouse architectures and translate best practices into workload-specific decisions
 - **[clickhouse/clickhousectl-cloud-deploy](https://officialskills.sh/clickhouse/skills/clickhousectl-cloud-deploy)** - Deploy to ClickHouse Cloud and migrate from local setups with clickhousectl
 - **[clickhouse/clickhousectl-local-dev](https://officialskills.sh/clickhouse/skills/clickhousectl-local-dev)** - Spin up a local ClickHouse development environment from zero with clickhousectl
+- **[clickhouse/loom-memory](https://github.com/ClickHouse/loom/tree/main/skills/loom-memory)** - Save and recall ClickHouse Loom memories linked to your code
+- **[clickhouse/loom-code](https://github.com/ClickHouse/loom/tree/main/skills/loom-code)** - Look up code in a ClickHouse Loom index before grepping
 
 </details>
 
