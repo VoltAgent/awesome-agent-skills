@@ -2061,6 +2061,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[tasteray/elicitation](https://github.com/tasteray/skills/tree/main/elicitation)** - Uncover user values and taste through natural conversation
 - **[tasteray/recommendations](https://github.com/tasteray/skills/tree/main/recommendations)** - Explained, taste-matched recommendations across movies, books, and games
 - **[felipealvarenga/fintech-skills](https://github.com/felipealvarenga/fintech-skills)** - 13 fintech engineering skills with vectors and measured evals
+- - **[samuhs/mad-science](https://github.com/samuhs/mad-science)** - Hypothesis-driven data science skills: hypotheses, leakage checks, review gates
 
 </details>
 
