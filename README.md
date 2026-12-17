@@ -76,7 +76,7 @@ The most contributed Agent Skills repository, built and maintained together with
 | [Brave](#skills-by-brave) | [Browserbase](#skills-by-browserbase) | [CodeRabbit](#skills-by-coderabbit) | [Coinbase](#skills-by-coinbase) |
 | [Datadog Labs](#skills-by-datadog-labs) | [Firebase](#skills-by-firebase) | [Flutter](#skills-by-flutter) | [Venice.ai](#skills-by-veniceai) |
 | [Red Hat](#skills-by-redhat) | [Community](#community-skills) | [Redis](#skills-by-redis) | [NVIDIA](#skills-by-nvidia) |
-| [Google Cloud](#skills-by-google-cloud) | [Quality Standards](#skill-quality-standards) |  |  |
+| [Google Cloud](#skills-by-google-cloud) | [Depot](#skills-by-depot) | [Quality Standards](#skill-quality-standards) |  |
 
 <br/>
 
@@ -1501,6 +1501,18 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[cypress-io/cypress-author](https://github.com/cypress-io/ai-toolkit/tree/main/skills/cypress-author)** - Creates, updates, and fixes Cypress E2E and component tests.
 - **[cypress-io/cypress-explain](https://github.com/cypress-io/ai-toolkit/tree/main/skills/cypress-explain)** - Explains Cypress E2E and component tests, and answers questions about Cypress use and behavior. 
 - **[cypress-io/cypress-docs](https://github.com/cypress-io/ai-toolkit/tree/main/skills/cypress-docs)** - Search and extract Cypress information from official documentation.
+
+</details>
+
+<details>
+<summary><h3 style="display:inline">Skills by Depot</h3></summary>
+
+Official skills from Depot for container builds, GitHub Actions runners, and Depot CI. 4 skills.
+
+- **[depot/depot-container-builds](https://github.com/depot/skills/tree/main/skills/depot-container-builds)** - Build Docker images with `depot build` and `depot bake`.
+- **[depot/depot-github-runners](https://github.com/depot/skills/tree/main/skills/depot-github-runners)** - Set up and debug GitHub Actions jobs on Depot runners.
+- **[depot/depot-ci](https://github.com/depot/skills/tree/main/skills/depot-ci)** - Run, debug, and migrate GitHub Actions workflows on Depot CI.
+- **[depot/depot-general](https://github.com/depot/skills/tree/main/skills/depot-general)** - Install the Depot CLI, sign in, and manage projects.
 
 </details>
 
