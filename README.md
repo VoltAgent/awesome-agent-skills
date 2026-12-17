@@ -1907,6 +1907,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[nia-teams/agent-bridge](https://github.com/nia-teams/agent-bridge)** - Connect local AI coding CLIs to multi-user team chats.
 - **[komako-workshop/stringers](https://github.com/komako-workshop/stringers/tree/main/skills/stringers)** - Research mobile apps and run local App Store preflight
 
+- **[yinnho/diting](https://github.com/yinnho/diting)** - Single-binary Rust + V8 web & information engine for AI agents (zero Chromium): JS-rendered Markdown extraction, 21-engine meta-search, screenshots, interactive sessions, CDP, native WebMCP, and built-in 15-tool MCP stdio (`npx skills add yinnho/diting`)
 </details>
 
 <details>
