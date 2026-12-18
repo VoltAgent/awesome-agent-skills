@@ -1898,6 +1898,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[mintdotgg/mint-threejs-skills](https://github.com/mintdotgg/mint-threejs-skills)** - Build Three.js apps and games with Mint MCP 3D assets
 - **[sendbird/sendbird-client-plugin](https://github.com/sendbird/sendbird-client-plugin)** - Sendbird Chat, UIKit and Calls for iOS, Android and React
 - **[caru-ini/stack-diagram](https://github.com/caru-ini/stack-diagram)** - Architecture diagrams of your stack with official logos
+- **[websanya/drawio-diagrams](https://github.com/websanya/drawio-diagrams)** - Editable .drawio diagrams with orthogonal routing and native export
 - **[LeoStehlik/no-slop-ui](https://github.com/LeoStehlik/no-slop-ui)** - Reviews AI-generated interfaces for layout problems and missing states
 - **[signerlabs/shipswift-skills](https://github.com/signerlabs/shipswift-skills)** - SwiftUI components, animations, Metal shaders, charts and iOS backends
 - **[mikaozhao-dot/hardfence](https://github.com/mikaozhao-dot/hardfence)** - Add local guardrails for agent tools and file changes
