@@ -1907,6 +1907,8 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[nia-teams/agent-bridge](https://github.com/nia-teams/agent-bridge)** - Connect local AI coding CLIs to multi-user team chats.
 - **[komako-workshop/stringers](https://github.com/komako-workshop/stringers/tree/main/skills/stringers)** - Research mobile apps and run local App Store preflight
 
+- **[Sampaio12/veritas](https://github.com/Sampaio12/veritas)** - Pre-action claim-verification protocol for AI agents
+
 </details>
 
 <details>
