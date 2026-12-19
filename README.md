@@ -1606,6 +1606,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[PopostAI/popost](https://github.com/PopostAI/popost/tree/main/skills/popost)** - Remake viral social videos and carousels with editable projects
 - **[Virlo-AI/openshortform](https://github.com/Virlo-AI/openshortform)** - Audit short videos and research trends across social platforms
 - **[danfeistar/house-skills-kit](https://github.com/danfeistar/house-skills-kit)** - Role-based real estate workflows and calculators for Chinese teams
+- **[traxy-ai/traxy-plugin](https://github.com/traxy-ai/traxy-plugin)** - AI GTM engine skills and MCP server (https://api.traxy.ai/api/v1/mcp) for B2B teams to find ICP leads and run LinkedIn and email outbound with user approval.
 
 </details>
 
